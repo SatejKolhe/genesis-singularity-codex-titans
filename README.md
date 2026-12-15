@@ -17,4 +17,6 @@ See [`VALIDATION.md`](./VALIDATION.md) for component sign-offs and audit logs.
 ## Team Sheet
 | Name | GitHub Handle | Builder Components | Validator Components |
 | :--- | :--- | :--- | :--- |
+| Tirth Mungalpara | @tirthmungalpara232 | data/, backtester/, research/ | exchange/, bots/ |
+
 <!-- Add your row via a Pull Request -->

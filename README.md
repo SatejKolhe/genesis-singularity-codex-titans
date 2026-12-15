@@ -18,6 +18,5 @@ See [`VALIDATION.md`](./VALIDATION.md) for component sign-offs and audit logs.
 | Name | GitHub Handle | Builder Components | Validator Components |
 | :--- | :--- | :--- | :--- |
 | Tirth Mungalpara | @tirthmungalpara232 | `data/`, `backtester/`, `research/` | `exchange/`, `bots/` |
-
 | Satej Kolhe | @SatejKolhe | `exchange/`, `bots/` | `data/`, `backtester/`, `research/` |
 <!-- Add your row via a Pull Request -->

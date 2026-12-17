@@ -245,3 +245,6 @@ tempCodeRunnerFile.cpp
 
 # --- Project Raw Data ---
 data/raw/
+data/extracted/
+data/processed/
+data/logs/

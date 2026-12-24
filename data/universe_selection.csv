@@ -1,0 +1,501 @@
+company_name,sector,symbol,isin,first_date_in_data,last_date_in_data,eligible,not_eligible_reason,order_in_sector,selected
+Tenneco Clean Air India Ltd.,Automobile and Auto Components,TENNIND,INE19RI01016,2025-11-19,2026-12-22,N,first trade after the start of the window,1,N
+Amara Raja Energy & Mobility Ltd.,Automobile and Auto Components,ARE&M,INE885A01032,2021-12-01,2026-12-22,Y,,2,Y
+Bharat Forge Ltd.,Automobile and Auto Components,BHARATFORG,INE465A01025,2021-12-01,2026-12-22,Y,,3,Y
+Hero MotoCorp Ltd.,Automobile and Auto Components,HEROMOTOCO,INE158A01026,2021-12-01,2026-12-22,Y,,4,Y
+SPR Auto Technologies Ltd.,Automobile and Auto Components,SHRIPISTON,INE526E01018,2023-05-22,2026-12-22,N,first trade after the start of the window,5,N
+Tube Investments of India Ltd.,Automobile and Auto Components,TIINDIA,INE974X01010,2021-12-01,2026-12-22,Y,,6,Y
+MRF Ltd.,Automobile and Auto Components,MRF,INE883A01011,2021-12-01,2026-12-22,Y,,7,N
+Schaeffler India Ltd.,Automobile and Auto Components,SCHAEFFLER,INE513A01022,2021-12-01,2026-12-22,Y,,8,N
+Gabriel India Ltd.,Automobile and Auto Components,GABRIEL,INE524A01029,2021-12-01,2026-12-22,Y,,9,N
+Motherson Sumi Wiring India Ltd.,Automobile and Auto Components,MSUMI,INE0FS801015,2022-04-11,2026-12-22,N,first trade after the start of the window,10,N
+Minda Corporation Ltd.,Automobile and Auto Components,MINDACORP,INE842C01021,2021-12-01,2026-12-22,Y,,11,N
+Force Motors Ltd.,Automobile and Auto Components,FORCEMOT,INE451A01017,2021-12-01,2026-12-22,Y,,12,N
+Bosch Ltd.,Automobile and Auto Components,BOSCHLTD,INE323A01026,2021-12-01,2026-12-22,Y,,13,N
+Ceat Ltd.,Automobile and Auto Components,CEATLTD,INE482A01020,2021-12-01,2026-12-22,Y,,14,N
+Ather Energy Ltd.,Automobile and Auto Components,ATHERENERG,INE0LEZ01016,2025-05-06,2026-12-22,N,first trade after the start of the window,15,N
+Maruti Suzuki India Ltd.,Automobile and Auto Components,MARUTI,INE585B01010,2021-12-01,2026-12-22,Y,,16,N
+Eicher Motors Ltd.,Automobile and Auto Components,EICHERMOT,INE066A01021,2021-12-01,2026-12-22,Y,,17,N
+Sona BLW Precision Forgings Ltd.,Automobile and Auto Components,SONACOMS,INE073K01018,2021-12-01,2026-12-22,Y,,18,N
+JBM Auto Ltd.,Automobile and Auto Components,JBMA,INE927D01051,2021-12-01,2026-12-22,Y,,19,N
+Apollo Tyres Ltd.,Automobile and Auto Components,APOLLOTYRE,INE438A01022,2021-12-01,2026-12-22,Y,,20,N
+ZF Commercial Vehicle Control Systems India Ltd.,Automobile and Auto Components,ZFCVINDIA,INE342J01019,2021-12-01,2026-12-22,Y,,21,N
+Hyundai Motor India Ltd.,Automobile and Auto Components,HYUNDAI,INE0V6F01027,2024-10-22,2026-12-22,N,first trade after the start of the window,22,N
+CIE Automotive India Ltd.,Automobile and Auto Components,CIEINDIA,INE536H01010,2021-12-01,2026-12-22,Y,,23,N
+Asahi India Glass Ltd.,Automobile and Auto Components,ASAHIINDIA,INE439A01020,2021-12-01,2026-12-22,Y,,24,N
+Olectra Greentech Ltd.,Automobile and Auto Components,OLECTRA,INE260D01016,2022-01-04,2026-12-22,N,first trade after the start of the window,25,N
+Bajaj Auto Ltd.,Automobile and Auto Components,BAJAJ-AUTO,INE917I01010,2021-12-01,2026-12-22,Y,,26,N
+JK Tyre & Industries Ltd.,Automobile and Auto Components,JKTYRE,INE573A01042,2021-12-01,2026-12-22,Y,,27,N
+Balkrishna Industries Ltd.,Automobile and Auto Components,BALKRISIND,INE787D01026,2021-12-01,2026-12-22,Y,,28,N
+Sansera Engineering Ltd.,Automobile and Auto Components,SANSERA,INE953O01021,2021-12-01,2026-12-22,Y,,29,N
+Ola Electric Mobility Ltd.,Automobile and Auto Components,OLAELEC,INE0LXG01040,2024-08-09,2026-12-22,N,first trade after the start of the window,30,N
+Samvardhana Motherson International Ltd.,Automobile and Auto Components,MOTHERSON,INE775A01035,2021-12-01,2026-12-22,Y,,31,N
+Belrise Industries Ltd.,Automobile and Auto Components,BELRISE,INE894V01022,2025-05-28,2026-12-22,N,first trade after the start of the window,32,N
+Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,TMPV,INE155A01022,2021-12-01,2026-12-22,Y,,33,N
+Ramkrishna Forgings Ltd.,Automobile and Auto Components,RKFORGE,INE399G01023,2021-12-01,2026-12-22,Y,,34,N
+Craftsman Automation Ltd.,Automobile and Auto Components,CRAFTSMAN,INE00LO01017,2021-12-01,2026-12-22,Y,,35,N
+TVS Motor Company Ltd.,Automobile and Auto Components,TVSMOTOR,INE494B01023,2021-12-01,2026-12-22,Y,,36,N
+Exide Industries Ltd.,Automobile and Auto Components,EXIDEIND,INE302A01020,2021-12-01,2026-12-22,Y,,37,N
+UNO Minda Ltd.,Automobile and Auto Components,UNOMINDA,INE405E01023,2021-12-01,2026-12-22,Y,,38,N
+Endurance Technologies Ltd.,Automobile and Auto Components,ENDURANCE,INE913H01037,2021-12-01,2026-12-22,Y,,39,N
+Mahindra & Mahindra Ltd.,Automobile and Auto Components,M&M,INE101A01026,2021-12-01,2026-12-22,Y,,40,N
+Finolex Cables Ltd.,Capital Goods,FINCABLES,INE235A01022,2021-12-01,2026-12-22,Y,,1,Y
+Gallantt Ispat Ltd.,Capital Goods,GALLANTT,INE297H01019,2021-12-01,2026-12-22,Y,,2,Y
+Data Patterns (India) Ltd.,Capital Goods,DATAPATTNS,INE0IX101010,2021-12-24,2026-12-22,Y,,3,Y
+Timken India Ltd.,Capital Goods,TIMKEN,INE325A01013,2021-12-01,2026-12-22,Y,,4,Y
+Jyoti CNC Automation Ltd.,Capital Goods,JYOTICNC,INE980O01024,2024-01-16,2026-12-22,N,first trade after the start of the window,5,N
+Jupiter Wagons Ltd.,Capital Goods,JWL,INE209L01016,2021-12-01,2026-12-22,Y,,6,Y
+R R Kabel Ltd.,Capital Goods,RRKABEL,INE777K01022,2023-09-20,2026-12-22,N,first trade after the start of the window,7,N
+Garden Reach Shipbuilders & Engineers Ltd.,Capital Goods,GRSE,INE382Z01011,2021-12-01,2026-12-22,Y,,8,Y
+Bharat Heavy Electricals Ltd.,Capital Goods,BHEL,INE257A01026,2021-12-01,2026-12-22,Y,,9,Y
+APL Apollo Tubes Ltd.,Capital Goods,APLAPOLLO,INE702C01027,2021-12-01,2026-12-22,Y,,10,N
+Kaynes Technology India Ltd.,Capital Goods,KAYNES,INE918Z01012,2022-11-22,2026-12-22,N,first trade after the start of the window,11,N
+Carborundum Universal Ltd.,Capital Goods,CARBORUNIV,INE120A01034,2021-12-01,2026-12-22,Y,,12,N
+Emmvee Photovoltaic Power Ltd.,Capital Goods,EMMVEE,INE1C6T01020,2025-11-18,2026-12-22,N,first trade after the start of the window,13,N
+Syrma SGS Technology Ltd.,Capital Goods,SYRMA,INE0DYJ01015,2022-08-26,2026-12-22,N,first trade after the start of the window,14,N
+Premier Energies Ltd.,Capital Goods,PREMIERENE,INE0BS701011,2024-09-03,2026-12-22,N,first trade after the start of the window,15,N
+Triveni Turbine Ltd.,Capital Goods,TRITURBINE,INE152M01016,2021-12-01,2026-12-22,Y,,16,N
+INOX India Ltd.,Capital Goods,INOXINDIA,INE616N01034,2023-12-21,2026-12-22,N,first trade after the start of the window,17,N
+Inox Wind Ltd.,Capital Goods,INOXWIND,INE066P01011,2021-12-01,2026-12-22,Y,,18,N
+Cummins India Ltd.,Capital Goods,CUMMINSIND,INE298A01020,2021-12-01,2026-12-22,Y,,19,N
+PTC Industries Ltd.,Capital Goods,PTCIL,INE596F01018,2023-06-09,2026-12-22,N,first trade after the start of the window,20,N
+Siemens Ltd.,Capital Goods,SIEMENS,INE003A01024,2021-12-01,2026-12-22,Y,,21,N
+AIA Engineering Ltd.,Capital Goods,AIAENG,INE212H01026,2021-12-01,2026-12-22,Y,,22,N
+TD Power Systems Ltd.,Capital Goods,TDPOWERSYS,INE419M01035,2021-12-01,2026-12-22,Y,,23,N
+Honeywell Automation India Ltd.,Capital Goods,HONAUT,INE671A01010,2021-12-01,2026-12-22,Y,,24,N
+Graphite India Ltd.,Capital Goods,GRAPHITE,INE371A01025,2021-12-01,2026-12-22,Y,,25,N
+Aditya Infotech Ltd.,Capital Goods,CPPLUS,INE819V01029,2025-08-05,2026-12-22,N,first trade after the start of the window,26,N
+MTAR Technologies Ltd.,Capital Goods,MTARTECH,INE864I01014,2021-12-01,2026-12-22,Y,,27,N
+Godawari Power & Ispat Ltd.,Capital Goods,GPIL,INE177H01039,2021-12-01,2026-12-22,Y,,28,N
+Apar Industries Ltd.,Capital Goods,APARINDS,INE372A01015,2021-12-01,2026-12-22,Y,,29,N
+Kirloskar Brothers Ltd.,Capital Goods,KIRLOSBROS,INE732A01036,2021-12-01,2026-12-22,Y,,30,N
+Shyam Metalics and Energy Ltd.,Capital Goods,SHYAMMETL,INE810G01011,2021-12-01,2026-12-22,Y,,31,N
+Suzlon Energy Ltd.,Capital Goods,SUZLON,INE040H01021,2021-12-01,2026-12-22,Y,,32,N
+Azad Engineering Ltd.,Capital Goods,AZAD,INE02IJ01035,2023-12-28,2026-12-22,N,first trade after the start of the window,33,N
+Schneider Electric Infrastructure Ltd.,Capital Goods,SCHNEIDER,INE839M01018,2021-12-01,2026-12-22,Y,,34,N
+KSB Ltd.,Capital Goods,KSB,INE999A01023,2021-12-01,2026-12-22,Y,,35,N
+HEG Advanced Materials Ltd.,Capital Goods,HEGAM,INE545A01024,2024-10-18,2026-12-22,N,first trade after the start of the window,36,N
+Polycab India Ltd.,Capital Goods,POLYCAB,INE455K01017,2021-12-01,2026-12-22,Y,,37,N
+Astral Ltd.,Capital Goods,ASTRAL,INE006I01046,2021-12-01,2026-12-22,Y,,38,N
+BEML Ltd.,Capital Goods,BEML,INE258A01024,2021-12-01,2026-12-22,Y,,39,N
+Bharat Electronics Ltd.,Capital Goods,BEL,INE263A01024,2021-12-01,2026-12-22,Y,,40,N
+Elecon Engineering Co. Ltd.,Capital Goods,ELECON,INE205B01031,2021-12-01,2026-12-22,Y,,41,N
+Welspun Corp Ltd.,Capital Goods,WELCORP,INE191B01025,2021-12-01,2026-12-22,Y,,42,N
+Transformers And Rectifiers (India) Ltd.,Capital Goods,TARIL,INE763I01026,2021-12-01,2026-12-22,Y,,43,N
+CG Power and Industrial Solutions Ltd.,Capital Goods,CGPOWER,INE067A01029,2022-01-04,2026-12-22,N,first trade after the start of the window,44,N
+Ashok Leyland Ltd.,Capital Goods,ASHOKLEY,INE208A01029,2021-12-01,2026-12-22,Y,,45,N
+Elgi Equipments Ltd.,Capital Goods,ELGIEQUIP,INE285A01027,2021-12-01,2026-12-22,Y,,46,N
+Tata Motors Ltd.,Capital Goods,TMCV,INE1TAE01010,2025-11-26,2026-12-22,N,first trade after the start of the window,47,N
+Titagarh Rail Systems Ltd.,Capital Goods,TITAGARH,INE615H01020,2021-12-01,2026-12-22,Y,,48,N
+Kirloskar Oil Eng Ltd.,Capital Goods,KIRLOSENG,INE146L01010,2021-12-01,2026-12-22,Y,,49,N
+Tega Industries Ltd.,Capital Goods,TEGA,INE011K01018,2021-12-13,2026-12-22,Y,,50,N
+Cochin Shipyard Ltd.,Capital Goods,COCHINSHIP,INE704P01025,2021-12-01,2026-12-22,Y,,51,N
+Hindustan Aeronautics Ltd.,Capital Goods,HAL,INE066F01020,2021-12-01,2026-12-22,Y,,52,N
+Mazagoan Dock Shipbuilders Ltd.,Capital Goods,MAZDOCK,INE249Z01020,2021-12-01,2026-12-22,Y,,53,N
+GE Vernova T&D India Ltd.,Capital Goods,GVT&D,INE200A01026,2021-12-01,2026-12-22,Y,,54,N
+ABB India Ltd.,Capital Goods,ABB,INE117A01022,2021-12-01,2026-12-22,Y,,55,N
+Hitachi Energy India Ltd.,Capital Goods,POWERINDIA,INE07Y701011,2021-12-01,2026-12-22,Y,,56,N
+Zen Technologies Ltd.,Capital Goods,ZENTEC,INE251B01027,2021-12-01,2026-12-22,Y,,57,N
+Action Construction Equipment Ltd.,Capital Goods,ACE,INE731H01025,2021-12-01,2026-12-22,Y,,58,N
+Usha Martin Ltd.,Capital Goods,USHAMART,INE228A01035,2021-12-01,2026-12-22,Y,,59,N
+Supreme Industries Ltd.,Capital Goods,SUPREMEIND,INE195A01028,2021-12-01,2026-12-22,Y,,60,N
+Thermax Ltd.,Capital Goods,THERMAX,INE152A01029,2021-12-01,2026-12-22,Y,,61,N
+Bharat Dynamics Ltd.,Capital Goods,BDL,INE171Z01026,2021-12-01,2026-12-22,Y,,62,N
+HBL Engineering Ltd.,Capital Goods,HBLENGINE,INE292B01021,2021-12-01,2026-12-22,Y,,63,N
+Siemens Energy India Ltd.,Capital Goods,ENRIN,INE1NPP01017,2025-07-03,2026-12-22,N,first trade after the start of the window,64,N
+Escorts Kubota Ltd.,Capital Goods,ESCORTS,INE042A01014,2021-12-01,2026-12-22,Y,,65,N
+Waaree Energies Ltd.,Capital Goods,WAAREEENER,INE377N01017,2024-10-28,2026-12-22,N,first trade after the start of the window,66,N
+RHI MAGNESITA INDIA LTD.,Capital Goods,RHIM,INE743M01012,2021-12-01,2026-12-22,Y,,67,N
+KEI Industries Ltd.,Capital Goods,KEI,INE878B01027,2021-12-01,2026-12-22,Y,,68,N
+Jindal Saw Ltd.,Capital Goods,JINDALSAW,INE324A01032,2021-12-01,2026-12-22,Y,,69,N
+Aether Industries Ltd.,Chemicals,AETHER,INE0BWX01014,2022-06-03,2026-12-22,N,first trade after the start of the window,1,N
+Atul Ltd.,Chemicals,ATUL,INE100A01010,2021-12-01,2026-12-22,Y,,2,Y
+Gujarat Fluorochemicals Ltd.,Chemicals,FLUOROCHEM,INE09N301011,2021-12-01,2026-12-22,Y,,3,Y
+Deepak Fertilisers & Petrochemicals Corp. Ltd.,Chemicals,DEEPAKFERT,INE501A01019,2021-12-01,2026-12-22,Y,,4,Y
+UPL Ltd.,Chemicals,UPL,INE628A01036,2021-12-01,2026-12-22,Y,,5,N
+SRF Ltd.,Chemicals,SRF,INE647A01010,2021-12-01,2026-12-22,Y,,6,N
+Himadri Speciality Chemical Ltd.,Chemicals,HSCL,INE019C01026,2021-12-01,2026-12-22,Y,,7,N
+Sumitomo Chemical India Ltd.,Chemicals,SUMICHEM,INE258G01013,2021-12-01,2026-12-22,Y,,8,N
+Linde India Ltd.,Chemicals,LINDEINDIA,INE473A01011,2021-12-01,2026-12-22,Y,,9,N
+Deepak Nitrite Ltd.,Chemicals,DEEPAKNTR,INE288B01029,2021-12-01,2026-12-22,Y,,10,N
+Tata Chemicals Ltd.,Chemicals,TATACHEM,INE092A01019,2021-12-01,2026-12-22,Y,,11,N
+Solar Industries India Ltd.,Chemicals,SOLARINDS,INE343H01029,2021-12-01,2026-12-22,Y,,12,N
+Jubilant Ingrevia Ltd.,Chemicals,JUBLINGREA,INE0BY001018,2021-12-01,2026-12-22,Y,,13,N
+Aarti Industries Ltd.,Chemicals,AARTIIND,INE769A01020,2021-12-01,2026-12-22,Y,,14,N
+Paradeep Phosphates Ltd.,Chemicals,PARADEEP,INE088F01024,2022-05-27,2026-12-22,N,first trade after the start of the window,15,N
+PCBL Chemical Ltd.,Chemicals,PCBL,INE602A01031,2022-01-13,2026-12-22,N,first trade after the start of the window,16,N
+Fertilisers and Chemicals Travancore Ltd.,Chemicals,FACT,INE188A01015,2021-12-01,2026-12-22,Y,,17,N
+Coromandel International Ltd.,Chemicals,COROMANDEL,INE169A01031,2021-12-01,2026-12-22,Y,,18,N
+PI Industries Ltd.,Chemicals,PIIND,INE603J01030,2021-12-01,2026-12-22,Y,,19,N
+Swan Corp Ltd.,Chemicals,SWANCORP,INE665A01038,2021-12-01,2026-12-22,Y,,20,N
+Clean Science and Technology Ltd.,Chemicals,CLEAN,INE227W01023,2021-12-01,2026-12-22,Y,,21,N
+Navin Fluorine International Ltd.,Chemicals,NAVINFLUOR,INE048G01026,2021-12-01,2026-12-22,Y,,22,N
+Anupam Rasayan India Ltd.,Chemicals,ANURAS,INE930P01018,2021-12-01,2026-12-22,Y,,23,N
+Chambal Fertilizers & Chemicals Ltd.,Chemicals,CHAMBLFERT,INE085A01013,2021-12-01,2026-12-22,Y,,24,N
+Privi Speciality Chemicals Ltd.,Chemicals,PRIVISCL,INE959A01019,2021-12-01,2026-12-22,Y,,25,N
+Pidilite Industries Ltd.,Chemicals,PIDILITIND,INE318A01026,2021-12-01,2026-12-22,Y,,26,N
+Cemindia Projects Ltd.,Construction,CEMPRO,INE686A01026,2021-12-01,2026-12-22,Y,,1,Y
+Kalpataru Projects International Ltd.,Construction,KPIL,INE220B01022,2021-12-01,2026-12-22,Y,,2,N
+NBCC (India) Ltd.,Construction,NBCC,INE095N01031,2021-12-01,2026-12-22,Y,,3,N
+RITES Ltd.,Construction,RITES,INE320J01015,2021-12-01,2026-12-22,Y,,4,N
+Kec International Ltd.,Construction,KEC,INE389H01022,2021-12-01,2026-12-22,Y,,5,N
+Techno Electric & Engineering Company Ltd.,Construction,TECHNOE,INE285K01026,2021-12-01,2026-12-22,Y,,6,N
+Rail Vikas Nigam Ltd.,Construction,RVNL,INE415G01027,2021-12-01,2026-12-22,Y,,7,N
+Engineers India Ltd.,Construction,ENGINERSIN,INE510A01028,2021-12-01,2026-12-22,Y,,8,N
+IRB Infrastructure Developers Ltd.,Construction,IRB,INE821I01022,2021-12-01,2026-12-22,Y,,9,N
+Larsen & Toubro Ltd.,Construction,LT,INE018A01030,2021-12-01,2026-12-22,Y,,10,N
+NCC Ltd.,Construction,NCC,INE868B01028,2021-12-01,2026-12-22,Y,,11,N
+Afcons Infrastructure Ltd.,Construction,AFCONS,INE101I01011,2024-11-04,2026-12-22,N,first trade after the start of the window,12,N
+IRCON International Ltd.,Construction,IRCON,INE962Y01021,2021-12-01,2026-12-22,Y,,13,N
+UltraTech Cement Ltd.,Construction Materials,ULTRACEMCO,INE481G01011,2021-12-01,2026-12-22,Y,,1,Y
+ACC Ltd.,Construction Materials,ACC,INE012A01025,2021-12-01,2026-12-22,Y,,2,N
+Nuvoco Vistas Corporation Ltd.,Construction Materials,NUVOCO,INE118D01016,2021-12-01,2026-12-22,Y,,3,N
+Dalmia Bharat Ltd.,Construction Materials,DALBHARAT,INE00R701025,2021-12-01,2026-12-22,Y,,4,N
+JSW Cement Ltd.,Construction Materials,JSWCEMENT,INE718I01012,2025-08-14,2026-12-22,N,first trade after the start of the window,5,N
+India Cements Ltd.,Construction Materials,INDIACEM,INE383A01012,2021-12-01,2026-12-22,Y,,6,N
+Ambuja Cements Ltd.,Construction Materials,AMBUJACEM,INE079A01024,2021-12-01,2026-12-22,Y,,7,N
+J.K. Cement Ltd.,Construction Materials,JKCEMENT,INE823G01014,2021-12-01,2026-12-22,Y,,8,N
+The Ramco Cements Ltd.,Construction Materials,RAMCOCEM,INE331A01037,2021-12-01,2026-12-22,Y,,9,N
+Grasim Industries Ltd.,Construction Materials,GRASIM,INE047A01021,2021-12-01,2026-12-22,Y,,10,N
+Shree Cement Ltd.,Construction Materials,SHREECEM,INE070A01015,2021-12-01,2026-12-22,Y,,11,N
+Bata India Ltd.,Consumer Durables,BATAINDIA,INE176A01028,2021-12-01,2026-12-22,Y,,1,Y
+Asian Paints Ltd.,Consumer Durables,ASIANPAINT,INE021A01026,2021-12-01,2026-12-22,Y,,2,Y
+Amber Enterprises India Ltd.,Consumer Durables,AMBER,INE371P01015,2021-12-01,2026-12-22,Y,,3,N
+Voltas Ltd.,Consumer Durables,VOLTAS,INE226A01021,2021-12-01,2026-12-22,Y,,4,N
+Blue Star Ltd.,Consumer Durables,BLUESTARCO,INE472A01039,2021-12-01,2026-12-22,Y,,5,N
+Thangamayil Jewellery Ltd.,Consumer Durables,THANGAMAYL,INE085J01014,2021-12-01,2026-12-22,Y,,6,N
+Dixon Technologies (India) Ltd.,Consumer Durables,DIXON,INE935N01020,2021-12-01,2026-12-22,Y,,7,N
+Crompton Greaves Consumer Electricals Ltd.,Consumer Durables,CROMPTON,INE299U01018,2021-12-01,2026-12-22,Y,,8,N
+LG Electronics India Ltd.,Consumer Durables,LGEINDIA,INE324D01010,2025-10-14,2026-12-22,N,first trade after the start of the window,9,N
+Kalyan Jewellers India Ltd.,Consumer Durables,KALYANKJIL,INE303R01014,2021-12-01,2026-12-22,Y,,10,N
+Havells India Ltd.,Consumer Durables,HAVELLS,INE176B01034,2021-12-01,2026-12-22,Y,,11,N
+Kajaria Ceramics Ltd.,Consumer Durables,KAJARIACER,INE217B01036,2021-12-01,2026-12-22,Y,,12,N
+Titan Company Ltd.,Consumer Durables,TITAN,INE280A01028,2021-12-01,2026-12-22,Y,,13,N
+Berger Paints India Ltd.,Consumer Durables,BERGEPAINT,INE463A01038,2021-12-01,2026-12-22,Y,,14,N
+PG Electroplast Ltd.,Consumer Durables,PGEL,INE457L01029,2021-12-01,2026-12-22,Y,,15,N
+Whirlpool of India Ltd.,Consumer Durables,WHIRLPOOL,INE716A01013,2021-12-01,2026-12-22,Y,,16,N
+Cartrade Tech Ltd.,Consumer Services,CARTRADE,INE290S01011,2021-12-01,2026-12-22,Y,,1,Y
+Brainbees Solutions Ltd.,Consumer Services,FIRSTCRY,INE02RE01045,2024-08-13,2026-12-22,N,first trade after the start of the window,2,N
+Info Edge (India) Ltd.,Consumer Services,NAUKRI,INE663F01032,2021-12-01,2026-12-22,Y,,3,Y
+Trent Ltd.,Consumer Services,TRENT,INE849A01020,2021-12-01,2026-12-22,Y,,4,N
+Indiamart Intermesh Ltd.,Consumer Services,INDIAMART,INE933S01016,2021-12-01,2026-12-22,Y,,5,N
+Avenue Supermarts Ltd.,Consumer Services,DMART,INE192R01011,2021-12-01,2026-12-22,Y,,6,N
+EIH Ltd.,Consumer Services,EIHOTEL,INE230A01023,2021-12-01,2026-12-22,Y,,7,N
+Urban Company Ltd.,Consumer Services,URBANCO,INE0CAZ01013,2025-09-17,2026-12-22,N,first trade after the start of the window,8,N
+Jubilant Foodworks Ltd.,Consumer Services,JUBLFOOD,INE797F01020,2021-12-01,2026-12-22,Y,,9,N
+ITC Hotels Ltd.,Consumer Services,ITCHOTELS,INE379A01028,2025-02-11,2026-12-22,N,first trade after the start of the window,10,N
+FSN E-Commerce Ventures Ltd.,Consumer Services,NYKAA,INE388Y01029,2021-12-01,2026-12-22,Y,,11,N
+Lemon Tree Hotels Ltd.,Consumer Services,LEMONTREE,INE970X01018,2021-12-01,2026-12-22,Y,,12,N
+Indian Railway Catering And Tourism Corporation Ltd.,Consumer Services,IRCTC,INE335Y01020,2021-12-01,2026-12-22,Y,,13,N
+Indian Hotels Co. Ltd.,Consumer Services,INDHOTEL,INE053A01029,2021-12-01,2026-12-22,Y,,14,N
+BLS International Services Ltd.,Consumer Services,BLS,INE153T01027,2022-01-17,2026-12-22,N,first trade after the start of the window,15,N
+Eternal Ltd.,Consumer Services,ETERNAL,INE758T01015,2021-12-01,2026-12-22,Y,,16,N
+Meesho Ltd.,Consumer Services,MEESHO,INE0VDM01015,2025-12-10,2026-12-22,N,first trade after the start of the window,17,N
+Physicswallah Ltd.,Consumer Services,PWL,INE0LP301011,2025-11-18,2026-12-22,N,first trade after the start of the window,18,N
+Swiggy Ltd.,Consumer Services,SWIGGY,INE00H001014,2024-11-13,2026-12-22,N,first trade after the start of the window,19,N
+TBO Tek Ltd.,Consumer Services,TBOTEK,INE673O01025,2024-05-15,2026-12-22,N,first trade after the start of the window,20,N
+Lenskart Solutions Ltd.,Consumer Services,LENSKART,INE956O01016,2025-11-10,2026-12-22,N,first trade after the start of the window,21,N
+Vishal Mega Mart Ltd.,Consumer Services,VMM,INE01EA01019,2024-12-18,2026-12-22,N,first trade after the start of the window,22,N
+Devyani International Ltd.,Consumer Services,DEVYANI,INE872J01023,2021-12-01,2026-12-22,Y,,23,N
+Godrej Industries Ltd.,Diversified,GODREJIND,INE233A01035,2021-12-01,2026-12-22,Y,,1,N
+United Spirits Ltd.,Fast Moving Consumer Goods,UNITDSPR,INE854D01024,2021-12-01,2026-12-22,Y,,1,Y
+Gillette India Ltd.,Fast Moving Consumer Goods,GILLETTE,INE322A01010,2021-12-01,2026-12-22,Y,,2,Y
+United Breweries Ltd.,Fast Moving Consumer Goods,UBL,INE686F01025,2021-12-01,2026-12-22,Y,,3,Y
+AWL Agri Business Ltd.,Fast Moving Consumer Goods,AWL,INE699H01024,2022-02-08,2026-12-22,N,first trade after the start of the window,4,N
+Nestle India Ltd.,Fast Moving Consumer Goods,NESTLEIND,INE239A01024,2021-12-01,2026-12-22,Y,,5,N
+Cupid Ltd.,Fast Moving Consumer Goods,CUPID,INE509F01029,2021-12-01,2026-12-22,Y,,6,N
+Patanjali Foods Ltd.,Fast Moving Consumer Goods,PATANJALI,INE619A01035,2021-12-01,2026-12-22,Y,,7,N
+Britannia Industries Ltd.,Fast Moving Consumer Goods,BRITANNIA,INE216A01030,2021-12-01,2026-12-22,Y,,8,N
+Balrampur Chini Mills Ltd.,Fast Moving Consumer Goods,BALRAMCHIN,INE119A01028,2021-12-01,2026-12-22,Y,,9,N
+Emami Ltd.,Fast Moving Consumer Goods,EMAMILTD,INE548C01032,2021-12-01,2026-12-22,Y,,10,N
+E.I.D. Parry (India) Ltd.,Fast Moving Consumer Goods,EIDPARRY,INE126A01031,2021-12-01,2026-12-22,Y,,11,N
+Zydus Wellness Ltd.,Fast Moving Consumer Goods,ZYDUSWELL,INE768C01028,2021-12-01,2026-12-22,Y,,12,N
+Radico Khaitan Ltd,Fast Moving Consumer Goods,RADICO,INE944F01028,2021-12-01,2026-12-22,Y,,13,N
+Marico Ltd.,Fast Moving Consumer Goods,MARICO,INE196A01026,2021-12-01,2026-12-22,Y,,14,N
+Honasa Consumer Ltd.,Fast Moving Consumer Goods,HONASA,INE0J5401028,2023-11-07,2026-12-22,N,first trade after the start of the window,15,N
+Hindustan Unilever Ltd.,Fast Moving Consumer Goods,HINDUNILVR,INE030A01027,2021-12-01,2026-12-22,Y,,16,N
+Colgate Palmolive (India) Ltd.,Fast Moving Consumer Goods,COLPAL,INE259A01022,2021-12-01,2026-12-22,Y,,17,N
+LT Foods Ltd.,Fast Moving Consumer Goods,LTFOODS,INE818H01020,2021-12-01,2026-12-22,Y,,18,N
+Avanti Feeds Ltd.,Fast Moving Consumer Goods,AVANTIFEED,INE871C01038,2021-12-01,2026-12-22,Y,,19,N
+Godfrey Phillips India Ltd.,Fast Moving Consumer Goods,GODFRYPHLP,INE260B01028,2021-12-01,2026-12-22,Y,,20,N
+Tata Consumer Products Ltd.,Fast Moving Consumer Goods,TATACONSUM,INE192A01025,2021-12-01,2026-12-22,Y,,21,N
+CCL Products (I) Ltd.,Fast Moving Consumer Goods,CCL,INE421D01022,2021-12-01,2026-12-22,Y,,22,N
+Allied Blenders and Distillers Ltd.,Fast Moving Consumer Goods,ABDL,INE552Z01027,2024-07-02,2026-12-22,N,first trade after the start of the window,23,N
+Godrej Consumer Products Ltd.,Fast Moving Consumer Goods,GODREJCP,INE102D01028,2021-12-01,2026-12-22,Y,,24,N
+DOMS Industries Ltd.,Fast Moving Consumer Goods,DOMS,INE321T01012,2023-12-20,2026-12-22,N,first trade after the start of the window,25,N
+Varun Beverages Ltd.,Fast Moving Consumer Goods,VBL,INE200M01039,2021-12-01,2026-12-22,Y,,26,N
+Dabur India Ltd.,Fast Moving Consumer Goods,DABUR,INE016A01026,2021-12-01,2026-12-22,Y,,27,N
+ITC Ltd.,Fast Moving Consumer Goods,ITC,INE154A01025,2021-12-01,2026-12-22,Y,,28,N
+BSE Ltd.,Financial Services,BSE,INE118H01025,2021-12-01,2026-12-22,Y,,1,Y
+Piramal Finance Ltd.,Financial Services,PIRAMALFIN,INE202B01038,2025-11-21,2026-12-22,N,first trade after the start of the window,2,N
+Multi Commodity Exchange of India Ltd.,Financial Services,MCX,INE745G01043,2021-12-01,2026-12-22,Y,,3,Y
+Manappuram Finance Ltd.,Financial Services,MANAPPURAM,INE522D01027,2021-12-01,2026-12-22,Y,,4,Y
+Aditya Birla Capital Ltd.,Financial Services,ABCAPITAL,INE674K01013,2021-12-01,2026-12-22,Y,,5,Y
+ICICI Life Insurance Ltd.,Financial Services,ICICILIFE,INE726G01019,2021-12-01,2026-12-22,Y,,6,Y
+Bajaj Holdings & Investment Ltd.,Financial Services,BAJAJHLDNG,INE118A01012,2021-12-01,2026-12-22,Y,,7,Y
+ICICI Prudential Asset Management Company Ltd.,Financial Services,ICICIAMC,INE346A01027,2025-12-19,2026-12-22,N,first trade after the start of the window,8,N
+HDFC Asset Management Company Ltd.,Financial Services,HDFCAMC,INE127D01025,2021-12-01,2026-12-22,Y,,9,Y
+Computer Age Management Services Ltd.,Financial Services,CAMS,INE596I01020,2021-12-01,2026-12-22,Y,,10,Y
+Mahindra & Mahindra Financial Services Ltd.,Financial Services,M&MFIN,INE774D01024,2021-12-01,2026-12-22,Y,,11,Y
+UCO Bank,Financial Services,UCOBANK,INE691A01018,2021-12-01,2026-12-22,Y,,12,Y
+Nuvama Wealth Management Ltd.,Financial Services,NUVAMA,INE531F01023,2023-10-11,2026-12-22,N,first trade after the start of the window,13,N
+Shriram Finance Ltd.,Financial Services,SHRIRAMFIN,INE721A01047,2022-12-20,2026-12-22,N,first trade after the start of the window,14,N
+360 ONE WAM Ltd.,Financial Services,360ONE,INE466L01038,2023-01-23,2026-12-22,N,first trade after the start of the window,15,N
+IFCI Ltd.,Financial Services,IFCI,INE039A01010,2021-12-01,2026-12-22,Y,,16,N
+Union Bank of India,Financial Services,UNIONBANK,INE692A01016,2021-12-01,2026-12-22,Y,,17,N
+Bajaj Housing Finance Ltd.,Financial Services,BAJAJHFL,INE377Y01014,2024-09-16,2026-12-22,N,first trade after the start of the window,18,N
+Max Financial Services Ltd.,Financial Services,MFSL,INE180A01020,2021-12-01,2026-12-22,Y,,19,N
+Bajaj Finserv Ltd.,Financial Services,BAJAJFINSV,INE918I01026,2021-12-01,2026-12-22,Y,,20,N
+Indian Energy Exchange Ltd.,Financial Services,IEX,INE022Q01020,2021-12-01,2026-12-22,Y,,21,N
+HDFC Life Insurance Company Ltd.,Financial Services,HDFCLIFE,INE795G01014,2021-12-01,2026-12-22,Y,,22,N
+Central Bank of India,Financial Services,CENTRALBK,INE483A01010,2021-12-01,2026-12-22,Y,,23,N
+IDFC First Bank Ltd.,Financial Services,IDFCFIRSTB,INE092T01019,2021-12-01,2026-12-22,Y,,24,N
+Muthoot Finance Ltd.,Financial Services,MUTHOOTFIN,INE414G01012,2021-12-01,2026-12-22,Y,,25,N
+Motilal Oswal Financial Services Ltd.,Financial Services,MOTILALOFS,INE338I01027,2021-12-01,2026-12-22,Y,,26,N
+State Bank of India,Financial Services,SBIN,INE062A01020,2021-12-01,2026-12-22,Y,,27,N
+JM Financial Ltd.,Financial Services,JMFINANCIL,INE780C01023,2021-12-01,2026-12-22,Y,,28,N
+Cholamandalam Financial Holdings Ltd.,Financial Services,CHOLAHLDNG,INE149A01033,2021-12-01,2026-12-22,Y,,29,N
+Angel One Ltd.,Financial Services,ANGELONE,INE732I01021,2021-12-01,2026-12-22,Y,,30,N
+Cholamandalam Investment and Finance Company Ltd.,Financial Services,CHOLAFIN,INE121A01024,2021-12-01,2026-12-22,Y,,31,N
+Bandhan Bank Ltd.,Financial Services,BANDHANBNK,INE545U01014,2021-12-01,2026-12-22,Y,,32,N
+Aadhar Housing Finance Ltd.,Financial Services,AADHARHFC,INE883F01010,2024-05-15,2026-12-22,N,first trade after the start of the window,33,N
+Jio Financial Services Ltd.,Financial Services,JIOFIN,INE758E01017,2023-09-04,2026-12-22,N,first trade after the start of the window,34,N
+Star Health and Allied Insurance Company Ltd.,Financial Services,STARHEALTH,INE575P01011,2021-12-10,2026-12-22,Y,,35,N
+SBI Life Insurance Company Ltd.,Financial Services,SBILIFE,INE123W01016,2021-12-01,2026-12-22,Y,,36,N
+LIC Housing Finance Ltd.,Financial Services,LICHSGFIN,INE115A01026,2021-12-01,2026-12-22,Y,,37,N
+AU Small Finance Bank Ltd.,Financial Services,AUBANK,INE949L01017,2021-12-01,2026-12-22,Y,,38,N
+Bank of India,Financial Services,BANKINDIA,INE084A01016,2021-12-01,2026-12-22,Y,,39,N
+UTI Asset Management Company Ltd.,Financial Services,UTIAMC,INE094J01016,2021-12-01,2026-12-22,Y,,40,N
+SBI Cards and Payment Services Ltd.,Financial Services,SBICARD,INE018E01016,2021-12-01,2026-12-22,Y,,41,N
+The New India Assurance Company Ltd.,Financial Services,NIACL,INE470Y01017,2021-12-01,2026-12-22,Y,,42,N
+IIFL Finance Ltd.,Financial Services,IIFL,INE530B01024,2021-12-01,2026-12-22,Y,,43,N
+Bajaj Finance Ltd.,Financial Services,BAJFINANCE,INE296A01032,2021-12-01,2026-12-22,Y,,44,N
+Canara HSBC Life Insurance Company Ltd.,Financial Services,CANHLIFE,INE01TY01017,2025-10-17,2026-12-22,N,first trade after the start of the window,45,N
+Yes Bank Ltd.,Financial Services,YESBANK,INE528G01035,2021-12-01,2026-12-22,Y,,46,N
+Punjab National Bank,Financial Services,PNB,INE160A01022,2021-12-01,2026-12-22,Y,,47,N
+Authum Investment & Infrastructure Ltd.,Financial Services,AIIL,INE206F01022,2024-04-23,2026-12-22,N,first trade after the start of the window,48,N
+IDBI Bank Ltd.,Financial Services,IDBI,INE008A01015,2021-12-01,2026-12-22,Y,,49,N
+Tata Investment Corporation Ltd.,Financial Services,TATAINVEST,INE672A01026,2021-12-01,2026-12-22,Y,,50,N
+Sammaan Capital Ltd.,Financial Services,SAMMAANCAP,INE148I01020,2021-12-01,2026-12-22,Y,,51,N
+Billionbrains Garage Ventures Ltd.,Financial Services,GROWW,INE0HOQ01053,2025-11-12,2026-12-22,N,first trade after the start of the window,52,N
+Central Depository Services (India) Ltd.,Financial Services,CDSL,INE736A01011,2021-12-01,2026-12-22,Y,,53,N
+Home First Finance Company India Ltd.,Financial Services,HOMEFIRST,INE481N01025,2021-12-01,2026-12-22,Y,,54,N
+IndusInd Bank Ltd.,Financial Services,INDUSINDBK,INE095A01012,2021-12-01,2026-12-22,Y,,55,N
+Kotak Mahindra Bank Ltd.,Financial Services,KOTAKBANK,INE237A01036,2021-12-01,2026-12-22,Y,,56,N
+Power Finance Corporation Ltd.,Financial Services,PFC,INE134E01011,2021-12-01,2026-12-22,Y,,57,N
+ICICI Lombard General Insurance Company Ltd.,Financial Services,ICICIGI,INE765G01017,2021-12-01,2026-12-22,Y,,58,N
+PNB Housing Finance Ltd.,Financial Services,PNBHOUSING,INE572E01012,2021-12-01,2026-12-22,Y,,59,N
+Axis Bank Ltd.,Financial Services,AXISBANK,INE238A01034,2021-12-01,2026-12-22,Y,,60,N
+Can Fin Homes Ltd.,Financial Services,CANFINHOME,INE477A01020,2021-12-01,2026-12-22,Y,,61,N
+Anand Rathi Wealth Ltd.,Financial Services,ANANDRATHI,INE463V01026,2021-12-14,2026-12-22,Y,,62,N
+CRISIL Ltd.,Financial Services,CRISIL,INE007A01025,2021-12-01,2026-12-22,Y,,63,N
+HDFC Bank Ltd.,Financial Services,HDFCBANK,INE040A01034,2021-12-01,2026-12-22,Y,,64,N
+Pine Labs Ltd.,Financial Services,PINELABS,INE15B701018,2025-11-14,2026-12-22,N,first trade after the start of the window,65,N
+Choice International Ltd.,Financial Services,CHOICEIN,INE102B01014,2022-04-08,2026-12-22,N,first trade after the start of the window,66,N
+Federal Bank Ltd.,Financial Services,FEDERALBNK,INE171A01029,2021-12-01,2026-12-22,Y,,67,N
+Indian Bank,Financial Services,INDIANB,INE562A01011,2021-12-01,2026-12-22,Y,,68,N
+Indian Railway Finance Corporation Ltd.,Financial Services,IRFC,INE053F01010,2021-12-01,2026-12-22,Y,,69,N
+CreditAccess Grameen Ltd.,Financial Services,CREDITACC,INE741K01010,2021-12-01,2026-12-22,Y,,70,N
+Life Insurance Corporation of India,Financial Services,LICI,INE0J1Y01017,2022-05-17,2026-12-22,N,first trade after the start of the window,71,N
+REC Ltd.,Financial Services,RECLTD,INE020B01018,2021-12-01,2026-12-22,Y,,72,N
+L&T Finance Ltd.,Financial Services,LTF,INE498L01015,2021-12-01,2026-12-22,Y,,73,N
+Sundaram Finance Ltd.,Financial Services,SUNDARMFIN,INE660A01013,2021-12-01,2026-12-22,Y,,74,N
+Aptus Value Housing Finance India Ltd.,Financial Services,APTUS,INE852O01025,2021-12-01,2026-12-22,Y,,75,N
+Aditya Birla Sun Life AMC Ltd.,Financial Services,ABSLAMC,INE404A01024,2021-12-01,2026-12-22,Y,,76,N
+Kfin Technologies Ltd.,Financial Services,KFINTECH,INE138Y01010,2022-12-29,2026-12-22,N,first trade after the start of the window,77,N
+Tata Capital Ltd.,Financial Services,TATACAP,INE976I01016,2025-10-13,2026-12-22,N,first trade after the start of the window,78,N
+General Insurance Corporation of India,Financial Services,GICRE,INE481Y01014,2021-12-01,2026-12-22,Y,,79,N
+Bank of Baroda,Financial Services,BANKBARODA,INE028A01039,2021-12-01,2026-12-22,Y,,80,N
+HDB Financial Services Ltd.,Financial Services,HDBFS,INE756I01012,2025-07-02,2026-12-22,N,first trade after the start of the window,81,N
+ICICI Bank Ltd.,Financial Services,ICICIBANK,INE090A01021,2021-12-01,2026-12-22,Y,,82,N
+Poonawalla Fincorp Ltd.,Financial Services,POONAWALLA,INE511C01022,2021-12-01,2026-12-22,Y,,83,N
+Bank of Maharashtra,Financial Services,MAHABANK,INE457A01014,2021-12-01,2026-12-22,Y,,84,N
+Karur Vysya Bank Ltd.,Financial Services,KARURVYSYA,INE036D01028,2021-12-01,2026-12-22,Y,,85,N
+City Union Bank Ltd.,Financial Services,CUB,INE491A01021,2021-12-01,2026-12-22,Y,,86,N
+Nippon Life India Asset Management Ltd.,Financial Services,NAM-INDIA,INE298J01013,2021-12-01,2026-12-22,Y,,87,N
+RBL Bank Ltd.,Financial Services,RBLBANK,INE976G01028,2021-12-01,2026-12-22,Y,,88,N
+Capri Global Capital Ltd.,Financial Services,CGCL,INE180C01042,2021-12-01,2026-12-22,Y,,89,N
+One 97 Communications Ltd.,Financial Services,PAYTM,INE982J01020,2021-12-01,2026-12-22,Y,,90,N
+Indian Overseas Bank,Financial Services,IOB,INE565A01014,2021-12-01,2026-12-22,Y,,91,N
+Five-Star Business Finance Ltd.,Financial Services,FIVESTAR,INE128S01021,2022-11-21,2026-12-22,N,first trade after the start of the window,92,N
+Indian Renewable Energy Development Agency Ltd.,Financial Services,IREDA,INE202E01016,2023-11-29,2026-12-22,N,first trade after the start of the window,93,N
+Aavas Financiers Ltd.,Financial Services,AAVAS,INE216P01012,2021-12-01,2026-12-22,Y,,94,N
+Housing & Urban Development Corporation Ltd.,Financial Services,HUDCO,INE031A01017,2021-12-01,2026-12-22,Y,,95,N
+Jammu & Kashmir Bank Ltd.,Financial Services,J&KBANK,INE168A01041,2021-12-01,2026-12-22,Y,,96,N
+PB Fintech Ltd.,Financial Services,POLICYBZR,INE417T01026,2021-12-01,2026-12-22,Y,,97,N
+Canara Bank,Financial Services,CANBK,INE476A01022,2021-12-01,2026-12-22,Y,,98,N
+Aster DM Quality Care Ltd.,Healthcare,ASTERDM,INE914M01019,2021-12-01,2026-12-22,Y,,1,Y
+Granules India Ltd.,Healthcare,GRANULES,INE101D01020,2021-12-01,2026-12-22,Y,,2,Y
+NATCO Pharma Ltd.,Healthcare,NATCOPHARM,INE987B01026,2021-12-01,2026-12-22,Y,,3,Y
+Cohance Lifesciences Ltd.,Healthcare,COHANCE,INE03QK01018,2021-12-01,2026-12-22,Y,,4,Y
+Apollo Hospitals Enterprise Ltd.,Healthcare,APOLLOHOSP,INE437A01024,2021-12-01,2026-12-22,Y,,5,N
+Global Health Ltd.,Healthcare,MEDANTA,INE474Q01031,2022-11-16,2026-12-22,N,first trade after the start of the window,6,N
+Mankind Pharma Ltd.,Healthcare,MANKIND,INE634S01028,2023-05-09,2026-12-22,N,first trade after the start of the window,7,N
+Glaxosmithkline Pharmaceuticals Ltd.,Healthcare,GLAXO,INE159A01016,2021-12-01,2026-12-22,Y,,8,N
+Rubicon Research Ltd.,Healthcare,RUBICON,INE506V01022,2025-10-16,2026-12-22,N,first trade after the start of the window,9,N
+Piramal Pharma Ltd.,Healthcare,PPLPHARMA,INE0DK501011,2022-11-03,2026-12-22,N,first trade after the start of the window,10,N
+Dr. Reddy's Laboratories Ltd.,Healthcare,DRREDDY,INE089A01031,2021-12-01,2026-12-22,Y,,11,N
+Dr. Lal Path Labs Ltd.,Healthcare,LALPATHLAB,INE600L01024,2021-12-01,2026-12-22,Y,,12,N
+Abbott India Ltd.,Healthcare,ABBOTINDIA,INE358A01014,2021-12-01,2026-12-22,Y,,13,N
+Sai Life Sciences Ltd.,Healthcare,SAILIFE,INE570L01029,2024-12-18,2026-12-22,N,first trade after the start of the window,14,N
+Divi's Laboratories Ltd.,Healthcare,DIVISLAB,INE361B01024,2021-12-01,2026-12-22,Y,,15,N
+Acutaas Chemicals Ltd.,Healthcare,ACUTAAS,INE00FF01025,2025-04-25,2026-12-22,N,first trade after the start of the window,16,N
+Narayana Hrudayalaya Ltd.,Healthcare,NH,INE410P01011,2021-12-01,2026-12-22,Y,,17,N
+Rainbow Childrens Medicare Ltd.,Healthcare,RAINBOW,INE961O01016,2022-05-10,2026-12-22,N,first trade after the start of the window,18,N
+Syngene International Ltd.,Healthcare,SYNGENE,INE398R01022,2021-12-01,2026-12-22,Y,,19,N
+Glenmark Pharmaceuticals Ltd.,Healthcare,GLENMARK,INE935A01035,2021-12-01,2026-12-22,Y,,20,N
+Onesource Specialty Pharma Ltd.,Healthcare,ONESOURCE,INE013P01021,2025-02-06,2026-12-22,N,first trade after the start of the window,21,N
+Aurobindo Pharma Ltd.,Healthcare,AUROPHARMA,INE406A01037,2021-12-01,2026-12-22,Y,,22,N
+Cipla Ltd.,Healthcare,CIPLA,INE059A01026,2021-12-01,2026-12-22,Y,,23,N
+Neuland Laboratories Ltd.,Healthcare,NEULANDLAB,INE794A01010,2021-12-01,2026-12-22,Y,,24,N
+Biocon Ltd.,Healthcare,BIOCON,INE376G01013,2021-12-01,2026-12-22,Y,,25,N
+Torrent Pharmaceuticals Ltd.,Healthcare,TORNTPHARM,INE685A01028,2021-12-01,2026-12-22,Y,,26,N
+Zydus Lifesciences Ltd.,Healthcare,ZYDUSLIFE,INE010B01027,2021-12-01,2026-12-22,Y,,27,N
+Lupin Ltd.,Healthcare,LUPIN,INE326A01037,2021-12-01,2026-12-22,Y,,28,N
+Emcure Pharmaceuticals Ltd.,Healthcare,EMCURE,INE168P01015,2024-07-10,2026-12-22,N,first trade after the start of the window,29,N
+Wockhardt Ltd.,Healthcare,WOCKPHARMA,INE049B01025,2021-12-01,2026-12-22,Y,,30,N
+Poly Medicure Ltd.,Healthcare,POLYMED,INE205C01021,2021-12-01,2026-12-22,Y,,31,N
+Fortis Healthcare Ltd.,Healthcare,FORTIS,INE061F01013,2021-12-01,2026-12-22,Y,,32,N
+Krishna Institute of Medical Sciences Ltd.,Healthcare,KIMS,INE967H01025,2021-12-01,2026-12-22,Y,,33,N
+Anthem Biosciences Ltd.,Healthcare,ANTHEM,INE0CZ201020,2025-07-21,2026-12-22,N,first trade after the start of the window,34,N
+Sun Pharmaceutical Industries Ltd.,Healthcare,SUNPHARMA,INE044A01036,2021-12-01,2026-12-22,Y,,35,N
+Vijaya Diagnostic Centre Ltd.,Healthcare,VIJAYA,INE043W01024,2021-12-01,2026-12-22,Y,,36,N
+Ajanta Pharmaceuticals Ltd.,Healthcare,AJANTPHARM,INE031B01049,2021-12-01,2026-12-22,Y,,37,N
+Max Healthcare Institute Ltd.,Healthcare,MAXHEALTH,INE027H01010,2021-12-01,2026-12-22,Y,,38,N
+Alkem Laboratories Ltd.,Healthcare,ALKEM,INE540L01014,2021-12-01,2026-12-22,Y,,39,N
+Caplin Point Laboratories Ltd.,Healthcare,CAPLIPOINT,INE475E01026,2021-12-01,2026-12-22,Y,,40,N
+Gland Pharma Ltd.,Healthcare,GLAND,INE068V01023,2021-12-01,2026-12-22,Y,,41,N
+Concord Biotech Ltd.,Healthcare,CONCORDBIO,INE338H01029,2023-08-18,2026-12-22,N,first trade after the start of the window,42,N
+Laurus Labs Ltd.,Healthcare,LAURUSLABS,INE947Q01028,2021-12-01,2026-12-22,Y,,43,N
+Ipca Laboratories Ltd.,Healthcare,IPCALAB,INE571A01038,2021-12-01,2026-12-22,Y,,44,N
+Zensar Technolgies Ltd.,Information Technology,ZENSARTECH,INE520A01027,2021-12-01,2026-12-22,Y,,1,Y
+Tata Elxsi Ltd.,Information Technology,TATAELXSI,INE670A01012,2021-12-01,2026-12-22,Y,,2,Y
+Netweb Technologies India Ltd.,Information Technology,NETWEB,INE0NT901020,2023-07-27,2026-12-22,N,first trade after the start of the window,3,N
+Tata Technologies Ltd.,Information Technology,TATATECH,INE142M01025,2023-11-30,2026-12-22,N,first trade after the start of the window,4,N
+HCL Technologies Ltd.,Information Technology,HCLTECH,INE860A01027,2021-12-01,2026-12-22,Y,,5,Y
+Intellect Design Arena Ltd.,Information Technology,INTELLECT,INE306R01017,2021-12-01,2026-12-22,Y,,6,N
+Infosys Ltd.,Information Technology,INFY,INE009A01021,2021-12-01,2026-12-22,Y,,7,N
+Birlasoft Ltd.,Information Technology,BSOFT,INE836A01035,2021-12-01,2026-12-22,Y,,8,N
+MphasiS Ltd.,Information Technology,MPHASIS,INE356A01018,2021-12-01,2026-12-22,Y,,9,N
+Affle 3i Ltd.,Information Technology,AFFLE,INE00WC01027,2021-12-01,2026-12-22,Y,,10,N
+LTM Ltd.,Information Technology,LTM,INE214T01019,2021-12-01,2026-12-22,Y,,11,N
+L&T Technology Services Ltd.,Information Technology,LTTS,INE010V01017,2021-12-01,2026-12-22,Y,,12,N
+Tech Mahindra Ltd.,Information Technology,TECHM,INE669C01036,2021-12-01,2026-12-22,Y,,13,N
+Hexaware Technologies Ltd.,Information Technology,HEXT,INE093A01041,2025-02-19,2026-12-22,N,first trade after the start of the window,14,N
+Tata Consultancy Services Ltd.,Information Technology,TCS,INE467B01029,2021-12-01,2026-12-22,Y,,15,N
+Wipro Ltd.,Information Technology,WIPRO,INE075A01022,2021-12-01,2026-12-22,Y,,16,N
+Cyient Ltd.,Information Technology,CYIENT,INE136B01020,2021-12-01,2026-12-22,Y,,17,N
+KPIT Technologies Ltd.,Information Technology,KPITTECH,INE04I401011,2021-12-01,2026-12-22,Y,,18,N
+Persistent Systems Ltd.,Information Technology,PERSISTENT,INE262H01021,2021-12-01,2026-12-22,Y,,19,N
+Inventurus Knowledge Solutions Ltd.,Information Technology,IKS,INE115Q01022,2024-12-19,2026-12-22,N,first trade after the start of the window,20,N
+Oracle Financial Services Software Ltd.,Information Technology,OFSS,INE881D01027,2021-12-01,2026-12-22,Y,,21,N
+Sagility Ltd.,Information Technology,SAGILITY,INE0W2G01015,2024-11-12,2026-12-22,N,first trade after the start of the window,22,N
+Fractal Analytics Ltd.,Information Technology,FRACTAL,INE212S01015,2026-02-16,2026-12-22,N,first trade after the start of the window,23,N
+Black Box Ltd.,Information Technology,BBOX,INE676A01027,2021-12-03,2026-12-22,Y,,24,N
+Coforge Ltd.,Information Technology,COFORGE,INE591G01025,2021-12-01,2026-12-22,Y,,25,N
+Prime Focus Ltd.,Media Entertainment & Publication,PFOCUS,INE367G01038,2021-12-01,2026-12-22,Y,,1,N
+Zee Entertainment Enterprises Ltd.,Media Entertainment & Publication,ZEEL,INE256A01028,2021-12-01,2026-12-22,Y,,2,N
+Sun TV Network Ltd.,Media Entertainment & Publication,SUNTV,INE424H01027,2021-12-01,2026-12-22,Y,,3,N
+PVR INOX Ltd.,Media Entertainment & Publication,PVRINOX,INE191H01014,2021-12-01,2026-12-22,Y,,4,N
+Vedanta Ltd.,Metals & Mining,VEDL,INE205A01025,2021-12-01,2026-12-22,Y,,1,Y
+Vedanta Aluminium Metal Ltd.,Metals & Mining,VAML,INE1CDF01017,2026-06-30,2026-12-22,N,first trade after the start of the window,2,N
+Gravita India Ltd.,Metals & Mining,GRAVITA,INE024L01027,2021-12-01,2026-12-22,Y,,3,Y
+Hindustan Zinc Ltd.,Metals & Mining,HINDZINC,INE267A01025,2021-12-01,2026-12-22,Y,,4,N
+Jindal Stainless Ltd.,Metals & Mining,JSL,INE220G01021,2021-12-01,2026-12-22,Y,,5,N
+Jindal Steel Ltd.,Metals & Mining,JINDALSTEL,INE749A01030,2021-12-01,2026-12-22,Y,,6,N
+Sarda Energy and Minerals Ltd.,Metals & Mining,SARDAEN,INE385C01021,2021-12-01,2026-12-22,Y,,7,N
+NMDC Steel Ltd.,Metals & Mining,NSLNISP,INE0NNS01018,2023-03-06,2026-12-22,N,first trade after the start of the window,8,N
+Lloyds Metals And Energy Ltd.,Metals & Mining,LLOYDSME,INE281B01032,2023-07-17,2026-12-22,N,first trade after the start of the window,9,N
+Adani Enterprises Ltd.,Metals & Mining,ADANIENT,INE423A01024,2021-12-01,2026-12-22,Y,,10,N
+Vedanta Iron and Steel Ltd.,Metals & Mining,VISL,INE1CLE01013,2026-06-30,2026-12-22,N,first trade after the start of the window,11,N
+Gujarat Mineral Development Corporation Ltd.,Metals & Mining,GMDCLTD,INE131A01031,2021-12-01,2026-12-22,Y,,12,N
+Hindalco Industries Ltd.,Metals & Mining,HINDALCO,INE038A01020,2021-12-01,2026-12-22,Y,,13,N
+Hindustan Copper Ltd.,Metals & Mining,HINDCOPPER,INE531E01026,2021-12-01,2026-12-22,Y,,14,N
+JSW Steel Ltd.,Metals & Mining,JSWSTEEL,INE019A01038,2021-12-01,2026-12-22,Y,,15,N
+Jain Resource Recycling Ltd.,Metals & Mining,JAINREC,INE0YD401026,2025-10-01,2026-12-22,N,first trade after the start of the window,16,N
+National Aluminium Co. Ltd.,Metals & Mining,NATIONALUM,INE139A01034,2021-12-01,2026-12-22,Y,,17,N
+NMDC Ltd.,Metals & Mining,NMDC,INE584A01023,2021-12-01,2026-12-22,Y,,18,N
+Tata Steel Ltd.,Metals & Mining,TATASTEEL,INE081A01020,2021-12-01,2026-12-22,Y,,19,N
+Steel Authority of India Ltd.,Metals & Mining,SAIL,INE114A01011,2021-12-01,2026-12-22,Y,,20,N
+Adani Total Gas Ltd.,Oil Gas & Consumable Fuels,ATGL,INE399L01023,2022-02-28,2026-12-22,N,first trade after the start of the window,1,N
+Bharat Coking Coal Ltd.,Oil Gas & Consumable Fuels,BHARATCOAL,INE05XR01022,2026-01-19,2026-12-22,N,first trade after the start of the window,2,N
+Hindustan Petroleum Corporation Ltd.,Oil Gas & Consumable Fuels,HINDPETRO,INE094A01015,2021-12-01,2026-12-22,Y,,3,Y
+Mahanagar Gas Ltd.,Oil Gas & Consumable Fuels,MGL,INE002S01010,2021-12-01,2026-12-22,Y,,4,Y
+Chennai Petroleum Corporation Ltd.,Oil Gas & Consumable Fuels,CHENNPETRO,INE178A01016,2021-12-01,2026-12-22,Y,,5,N
+Oil India Ltd.,Oil Gas & Consumable Fuels,OIL,INE274J01014,2021-12-01,2026-12-22,Y,,6,N
+Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,ONGC,INE213A01029,2021-12-01,2026-12-22,Y,,7,N
+Coal India Ltd.,Oil Gas & Consumable Fuels,COALINDIA,INE522F01014,2021-12-01,2026-12-22,Y,,8,N
+Petronet LNG Ltd.,Oil Gas & Consumable Fuels,PETRONET,INE347G01014,2021-12-01,2026-12-22,Y,,9,N
+GAIL (India) Ltd.,Oil Gas & Consumable Fuels,GAIL,INE129A01019,2021-12-01,2026-12-22,Y,,10,N
+Indraprastha Gas Ltd.,Oil Gas & Consumable Fuels,IGL,INE203G01027,2021-12-01,2026-12-22,Y,,11,N
+Reliance Industries Ltd.,Oil Gas & Consumable Fuels,RELIANCE,INE002A01018,2021-12-01,2026-12-22,Y,,12,N
+Aegis Vopak Terminals Ltd.,Oil Gas & Consumable Fuels,AEGISVOPAK,INE0INX01018,2025-06-02,2026-12-22,N,first trade after the start of the window,13,N
+Vedanta Oil and Gas Ltd.,Oil Gas & Consumable Fuels,VOGL,INE704J01044,2026-06-30,2026-12-22,N,first trade after the start of the window,14,N
+Indian Oil Corporation Ltd.,Oil Gas & Consumable Fuels,IOC,INE242A01010,2021-12-01,2026-12-22,Y,,15,N
+Mangalore Refinery & Petrochemicals Ltd.,Oil Gas & Consumable Fuels,MRPL,INE103A01014,2021-12-01,2026-12-22,Y,,16,N
+Aegis Logistics Ltd.,Oil Gas & Consumable Fuels,AEGISLOG,INE208C01025,2021-12-01,2026-12-22,Y,,17,N
+Bharat Petroleum Corporation Ltd.,Oil Gas & Consumable Fuels,BPCL,INE029A01011,2021-12-01,2026-12-22,Y,,18,N
+Castrol India Ltd.,Oil Gas & Consumable Fuels,CASTROLIND,INE172A01027,2021-12-01,2026-12-22,Y,,19,N
+Power Grid Corporation of India Ltd.,Power,POWERGRID,INE752E01010,2021-12-01,2026-12-22,Y,,1,Y
+Clean Max Enviro Energy Solutions Ltd.,Power,CLEANMAX,INE647U01026,2026-03-02,2026-12-22,N,first trade after the start of the window,2,N
+ACME Solar Holdings Ltd.,Power,ACMESOLAR,INE622W01025,2024-11-13,2026-12-22,N,first trade after the start of the window,3,N
+Adani Power Ltd.,Power,ADANIPOWER,INE814H01029,2021-12-01,2026-12-22,Y,,4,Y
+Nava Ltd.,Power,NAVA,INE725A01030,2022-07-29,2026-12-22,N,first trade after the start of the window,5,N
+JSW Energy Ltd.,Power,JSWENERGY,INE121E01018,2022-04-25,2026-12-22,N,first trade after the start of the window,6,N
+Tata Power Co. Ltd.,Power,TATAPOWER,INE245A01021,2021-12-01,2026-12-22,Y,,7,N
+Jaiprakash Power Ventures Ltd.,Power,JPPOWER,INE351F01018,2021-12-01,2026-12-22,Y,,8,N
+Torrent Power Ltd.,Power,TORNTPOWER,INE813H01021,2021-12-01,2026-12-22,Y,,9,N
+NLC India Ltd.,Power,NLCINDIA,INE589A01014,2021-12-01,2026-12-22,Y,,10,N
+Adani Energy Solutions Ltd.,Power,ADANIENSOL,INE931S01010,2022-02-14,2026-12-22,N,first trade after the start of the window,11,N
+CESC Ltd.,Power,CESC,INE486A01021,2021-12-01,2026-12-22,Y,,12,N
+SJVN Ltd.,Power,SJVN,INE002L01015,2021-12-01,2026-12-22,Y,,13,N
+NTPC Ltd.,Power,NTPC,INE733E01010,2021-12-01,2026-12-22,Y,,14,N
+NHPC Ltd.,Power,NHPC,INE848E01016,2021-12-01,2026-12-22,Y,,15,N
+NTPC Green Energy Ltd.,Power,NTPCGREEN,INE0ONG01011,2024-11-27,2026-12-22,N,first trade after the start of the window,16,N
+Vedanta Power Ltd.,Power,VEDPOWER,INE694L01019,2026-06-30,2026-12-22,N,first trade after the start of the window,17,N
+Adani Green Energy Ltd.,Power,ADANIGREEN,INE364U01010,2021-12-01,2026-12-22,Y,,18,N
+Reliance Power Ltd.,Power,RPOWER,INE614G01033,2021-12-27,2026-12-22,Y,,19,N
+EMBASSY OFFICE PARKS REIT,Realty,EMBASSY,INE041025011,,,N,no data in the Bhavcopy table,1,N
+Brookfield India Real Estate Trust,Realty,BIRET,INE0FDU25010,,,N,no data in the Bhavcopy table,2,N
+Bagmane Prime Office REIT,Realty,BAGMANE,INE2OVN25015,,,N,no data in the Bhavcopy table,3,N
+Oberoi Realty Ltd.,Realty,OBEROIRLTY,INE093I01010,2021-12-01,2026-12-22,Y,,4,Y
+Brigade Enterprises Ltd.,Realty,BRIGADE,INE791I01019,2021-12-01,2026-12-22,Y,,5,N
+Anant Raj Ltd.,Realty,ANANTRAJ,INE242C01024,2021-12-01,2026-12-22,Y,,6,N
+Signatureglobal (India) Ltd.,Realty,SIGNATURE,INE903U01023,2023-09-27,2026-12-22,N,first trade after the start of the window,7,N
+Lodha Developers Ltd.,Realty,LODHA,INE670K01029,2021-12-01,2026-12-22,Y,,8,N
+Prestige Estates Projects Ltd.,Realty,PRESTIGE,INE811K01011,2021-12-01,2026-12-22,Y,,9,N
+Aditya Birla Real Estate Ltd.,Realty,ABREL,INE055A01016,2021-12-01,2026-12-22,Y,,10,N
+DLF Ltd.,Realty,DLF,INE271C01023,2021-12-01,2026-12-22,Y,,11,N
+Sobha Ltd.,Realty,SOBHA,INE671H01015,2021-12-01,2026-12-22,Y,,12,N
+Godrej Properties Ltd.,Realty,GODREJPROP,INE484J01027,2021-12-01,2026-12-22,Y,,13,N
+Phoenix Mills Ltd.,Realty,PHOENIXLTD,INE211B01039,2021-12-01,2026-12-22,Y,,14,N
+InterGlobe Aviation Ltd.,Services,INDIGO,INE646L01027,2021-12-01,2026-12-22,Y,,1,Y
+JSW Infrastructure Ltd.,Services,JSWINFRA,INE880J01026,2023-10-03,2026-12-22,N,first trade after the start of the window,2,N
+Central Mine Planning & Design Institute Ltd.,Services,CMPDI,INE05HV01027,2026-03-30,2026-12-22,N,first trade after the start of the window,3,N
+Shipping Corporation of India Ltd.,Services,SCI,INE109A01011,2021-12-01,2026-12-22,Y,,4,N
+Redington Ltd.,Services,REDINGTON,INE891D01026,2021-12-01,2026-12-22,Y,,5,N
+Container Corporation of India Ltd.,Services,CONCOR,INE111A01025,2021-12-01,2026-12-22,Y,,6,N
+Delhivery Ltd.,Services,DELHIVERY,INE148O01028,2022-05-24,2026-12-22,N,first trade after the start of the window,7,N
+Adani Ports and Special Economic Zone Ltd.,Services,ADANIPORTS,INE742F01042,2021-12-01,2026-12-22,Y,,8,N
+International Gemological Institute Ltd.,Services,IGIL,INE0Q9301021,2024-12-20,2026-12-22,N,first trade after the start of the window,9,N
+Firstsource Solutions Ltd.,Services,FSL,INE684F01012,2021-12-01,2026-12-22,Y,,10,N
+MMTC Ltd.,Services,MMTC,INE123F01029,2021-12-01,2026-12-22,Y,,11,N
+eClerx Services Ltd.,Services,ECLERX,INE738I01010,2021-12-01,2026-12-22,Y,,12,N
+GMR Airports Ltd.,Services,GMRAIRPORT,INE776C01039,2021-12-01,2026-12-22,Y,,13,N
+Great Eastern Shipping Co. Ltd.,Services,GESHIP,INE017A01032,2021-12-01,2026-12-22,Y,,14,N
+Tejas Networks Ltd.,Telecommunication,TEJASNET,INE010J01012,2021-12-01,2026-12-22,Y,,1,Y
+Tata Teleservices (Maharashtra) Ltd.,Telecommunication,TTML,INE517B01013,2021-12-01,2026-12-22,Y,,2,N
+Bharti Airtel Ltd.,Telecommunication,BHARTIARTL,INE397D01024,2021-12-01,2026-12-22,Y,,3,N
+Bharti Hexacom Ltd.,Telecommunication,BHARTIHEXA,INE343G01021,2024-04-12,2026-12-22,N,first trade after the start of the window,4,N
+Vodafone Idea Ltd.,Telecommunication,IDEA,INE669E01016,2021-12-01,2026-12-22,Y,,5,N
+HFCL Ltd.,Telecommunication,HFCL,INE548A01028,2021-12-01,2026-12-22,Y,,6,N
+Tata Communications Ltd.,Telecommunication,TATACOMM,INE151A01013,2021-12-01,2026-12-22,Y,,7,N
+Indus Towers Ltd.,Telecommunication,INDUSTOWER,INE121J01017,2021-12-01,2026-12-22,Y,,8,N
+Railtel Corporation Of India Ltd.,Telecommunication,RAILTEL,INE0DD101019,2021-12-01,2026-12-22,Y,,9,N
+ITI Ltd.,Telecommunication,ITI,INE248A01017,2021-12-01,2026-12-22,Y,,10,N
+Sterlite Technologies Ltd.,Telecommunication,STLTECH,INE089C01029,2021-12-01,2026-05-13,N,stopped trading before the end of the window,11,N
+Page Industries Ltd.,Textiles,PAGEIND,INE761H01022,2021-12-01,2026-12-22,Y,,1,Y
+Welspun Living Ltd.,Textiles,WELSPUNLIV,INE192B01031,2021-12-01,2026-12-22,Y,,2,N
+Trident Ltd.,Textiles,TRIDENT,INE064C01022,2021-12-01,2026-12-22,Y,,3,N
+Vardhman Textiles Ltd.,Textiles,VTL,INE825A01020,2021-12-01,2026-12-22,Y,,4,N
+K.P.R. Mill Ltd.,Textiles,KPRMILL,INE930H01031,2021-12-01,2026-12-22,Y,,5,N

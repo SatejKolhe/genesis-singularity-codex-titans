@@ -1,0 +1,11 @@
+security_id,symbol,current_ticker,company_name,ex_date,purpose,category,parsed_factor,observed_ratio,data_check,auto_status,auto_note,source_file,decision,final_factor,notes
+SEC0033,ADANIPOWER,ADANIPOWER,Adani Power Limited,22-09-2025,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share,SPLIT,5,4.167,MISMATCH,ACCEPT,"price ratio in the data is 4.167, expected about 5.0",corporate_actions.csv,,,
+SEC1600,VEDL,VEDL,Vedanta Limited,30-04-2026,Demerger,DEMERGER_OR_SCHEME,,2.849,n/a,REJECT,"demerger, merger or scheme: no simple factor, decide by hand",corporate_actions.csv,,,
+SEC0246,BSE,BSE,BSE Limited,21-03-2022,Bonus 2:1,BONUS,3,3.013,MATCH,ACCEPTED_AUTO,,corporate_actions.csv,,,
+SEC0246,BSE,BSE,BSE Limited,23-05-2025,Bonus 2:1,BONUS,3,2.858,MATCH,ACCEPTED_AUTO,,corporate_actions.csv,,,
+SEC0257,CAMS,CAMS,Computer Age Management Services Limited,05-12-2025,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share,SPLIT,5,5.101,MATCH,ACCEPTED_AUTO,,corporate_actions.csv,,,
+SEC0578,HDFCAMC,HDFCAMC,HDFC Asset Management Company Limited,26-11-2025,Bonus 1:1,BONUS,2,1.992,MATCH,ACCEPTED_AUTO,,corporate_actions.csv,,,
+SEC0606,HINDPETRO,HINDPETRO,Hindustan Petroleum Corporation Limited,21-06-2024,Bonus 1:2,BONUS,1.5,1.537,MATCH,ACCEPTED_AUTO,,corporate_actions.csv,,,
+SEC0963,MCX,MCX,Multi Commodity Exchange of India Limited,02-01-2026,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share,SPLIT,5,4.959,MATCH,ACCEPTED_AUTO,,corporate_actions.csv,,,
+SEC1028,NAUKRI,NAUKRI,Info Edge (India) Limited,07-05-2025,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share,SPLIT,5,5.043,MATCH,ACCEPTED_AUTO,,corporate_actions.csv,,,
+SEC1181,POWERGRID,POWERGRID,Power Grid Corporation of India Limited,12-09-2023,Bonus 1:3,BONUS,1.333333,1.383,MATCH,ACCEPTED_AUTO,,corporate_actions.csv,,,

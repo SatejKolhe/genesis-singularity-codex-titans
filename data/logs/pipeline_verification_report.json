@@ -1,0 +1,186 @@
+{
+  "run_timestamp": "2026-12-23T16:14:25",
+  "mode": "run",
+  "stages": {
+    "identity": {
+      "passed": true,
+      "elapsed_sec": 13.03,
+      "checks": [
+        {
+          "passed": true,
+          "message": "security_master.csv exists",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "security_identifiers.csv exists",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "prices_with_security_id.csv exists",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "No security_assignment_problems.txt",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "All rows have security_id (unassigned=0)",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "No duplicate (date, security_id) rows (dups=0)",
+          "details": null
+        }
+      ]
+    },
+    "universe": {
+      "passed": true,
+      "elapsed_sec": 3.21,
+      "checks": [
+        {
+          "passed": true,
+          "message": "universe_selection.csv exists",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "universe_securities.csv exists",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "prices_universe.csv exists",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "At least 50 stocks in universe (found 50)",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "prices_universe.csv has 0 nulls (61918 rows)",
+          "details": null
+        }
+      ]
+    },
+    "actions": {
+      "passed": true,
+      "elapsed_sec": 2.11,
+      "checks": [
+        {
+          "passed": true,
+          "message": "corporate_actions.csv exists",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "adjustment_check.csv exists",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "prices_adjusted.csv exists",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "All corporate action ex-date returns OK (flagged=0)",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "Raw prices and cumulative_factor preserved alongside adjusted prices",
+          "details": null
+        }
+      ]
+    },
+    "verify": {
+      "passed": true,
+      "elapsed_sec": 25.11,
+      "checks": [
+        {
+          "passed": true,
+          "message": "validation_checks_run.csv exists",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "validation_log.csv exists",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "second_source_check.csv exists",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "All sanity check categories executed (9 checks)",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "Zero critical data integrity flags (found 0)",
+          "details": null
+        }
+      ]
+    },
+    "store": {
+      "passed": true,
+      "elapsed_sec": 1.01,
+      "checks": [
+        {
+          "passed": true,
+          "message": "singularity_data.db exists",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "prices.csv exists",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "SQLite row count matches CSV (61918 == 61918)",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "Contract 1 columns exact match: ['date', 'ticker', 'open', 'high', 'low', 'close', 'volume']",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "At least 50 tickers in prices.csv (found 50)",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "Zero NaN values in prices.csv",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "Zero duplicate (date, ticker) rows in prices.csv",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "All prices > 0 in prices.csv",
+          "details": null
+        },
+        {
+          "passed": true,
+          "message": "All volumes >= 0 in prices.csv",
+          "details": null
+        }
+      ]
+    }
+  }
+}

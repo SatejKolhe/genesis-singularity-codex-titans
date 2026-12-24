@@ -245,3 +245,13 @@ tempCodeRunnerFile.cpp
 
 # --- Project Raw Data ---
 data/raw/
+data/extracted/
+*.part
+
+# Large Intermediate CSVs (>100 MB GitHub limit)
+data/processed/prices_with_isin.csv
+data/processed/prices_with_security_id.csv
+data/processed/prices_universe.csv
+data/processed/prices_adjusted.csv
+data/processed/review/corporate_actions_ignored.csv
+data/logs/second_source_cache/

@@ -1,0 +1,21 @@
+sector,companies,share_percent,exact_quota,quota,usable,selected
+Automobile and Auto Components,40,8.0,4.0,4,32,4
+Capital Goods,69,13.8,6.9,7,54,7
+Chemicals,26,5.2,2.6,3,23,3
+Construction,13,2.6,1.3,1,12,1
+Construction Materials,11,2.2,1.1,1,10,1
+Consumer Durables,16,3.2,1.6,2,15,2
+Consumer Services,23,4.6,2.3,2,13,2
+Diversified,1,0.2,0.1,0,1,0
+Fast Moving Consumer Goods,28,5.6,2.8,3,24,3
+Financial Services,98,19.6,9.8,10,79,10
+Healthcare,44,8.8,4.4,4,33,4
+Information Technology,25,5.0,2.5,3,19,3
+Media Entertainment & Publication,4,0.8,0.4,0,4,0
+Metals & Mining,20,4.0,2.0,2,15,2
+Oil Gas & Consumable Fuels,19,3.8,1.9,2,15,2
+Power,19,3.8,1.9,2,12,2
+Realty,14,2.8,1.4,1,10,1
+Services,14,2.8,1.4,1,10,1
+Telecommunication,11,2.2,1.1,1,9,1
+Textiles,5,1.0,0.5,1,5,1

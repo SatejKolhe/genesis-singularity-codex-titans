@@ -1,4 +1,5 @@
 security_id,action_type,ex_date,adjustment_factor,source_reference
+SEC0033,SPLIT,2025-09-22,5.0,NSE corporate actions file corporate_actions.csv: Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share | accepted after manual review
 SEC0246,BONUS,2022-03-21,3.0,NSE corporate actions file corporate_actions.csv: Bonus 2:1
 SEC0246,BONUS,2025-05-23,3.0,NSE corporate actions file corporate_actions.csv: Bonus 2:1
 SEC0257,SPLIT,2025-12-05,5.0,NSE corporate actions file corporate_actions.csv: Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share

@@ -1,4 +1,5 @@
 security_id,current_ticker,action_type,ex_date,factor,raw_ratio_before_to_after,adjusted_return_percent,result
+SEC0033,ADANIPOWER,SPLIT,2025-09-22,5.0,4.167,20.0,OK
 SEC0246,BSE,BONUS,2022-03-21,3.0,3.013,-0.44,OK
 SEC0246,BSE,BONUS,2025-05-23,3.0,2.858,4.97,OK
 SEC0257,CAMS,SPLIT,2025-12-05,5.0,5.101,-1.98,OK

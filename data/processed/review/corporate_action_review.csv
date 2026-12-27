@@ -1,6 +1,6 @@
 security_id,symbol,current_ticker,company_name,ex_date,purpose,category,parsed_factor,observed_ratio,data_check,auto_status,auto_note,source_file,decision,final_factor,notes
-SEC0033,ADANIPOWER,ADANIPOWER,Adani Power Limited,22-09-2025,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share,SPLIT,5,4.167,MISMATCH,ACCEPT,"price ratio in the data is 4.167, expected about 5.0",corporate_actions.csv,,,
-SEC1600,VEDL,VEDL,Vedanta Limited,30-04-2026,Demerger,DEMERGER_OR_SCHEME,,2.849,n/a,REJECT,"demerger, merger or scheme: no simple factor, decide by hand",corporate_actions.csv,,,
+SEC0033,ADANIPOWER,ADANIPOWER,Adani Power Limited,22-09-2025,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share,SPLIT,5,4.167,MISMATCH,NEEDS_REVIEW,"price ratio in the data is 4.167, expected about 5.0",corporate_actions.csv,ACCEPT,5,"VERIFIED: Face Value Rs 10 -> Rs 2 split (factor 5.0); 709.40 / 5 = 141.88, 170.25 is +20.0% ex-date move"
+SEC1600,VEDL,VEDL,Vedanta Limited,30-04-2026,Demerger,DEMERGER_OR_SCHEME,,2.849,n/a,NEEDS_REVIEW,"demerger, merger or scheme: no simple factor, decide by hand",corporate_actions.csv,REJECT,,"VERIFIED: demerger kept unadjusted per policy"
 SEC0246,BSE,BSE,BSE Limited,21-03-2022,Bonus 2:1,BONUS,3,3.013,MATCH,ACCEPTED_AUTO,,corporate_actions.csv,,,
 SEC0246,BSE,BSE,BSE Limited,23-05-2025,Bonus 2:1,BONUS,3,2.858,MATCH,ACCEPTED_AUTO,,corporate_actions.csv,,,
 SEC0257,CAMS,CAMS,Computer Age Management Services Limited,05-12-2025,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share,SPLIT,5,5.101,MATCH,ACCEPTED_AUTO,,corporate_actions.csv,,,

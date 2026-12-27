@@ -1,14 +1,3 @@
-# Data Pipeline
-
-Python pipeline for scraping, cleaning, adjusting (splits/bonuses), validating, and storing NSE daily market data.
-
-## Storage Layout
-- `data/raw/` — Raw downloaded NSE files (gitignored; never committed).
-- `data/processed/` — Cleaned, adjusted datasets (e.g., `prices.csv`) consumed by `backtester/` and `research/`.
-
-## How to Run
-<!-- Add setup, scraping, cleaning, and storage commands once implemented -->
-
 # Singularity — NSE Daily Data Pipeline
 
 **Genesis 2.0 · Fintech Track: Singularity**
@@ -92,7 +81,12 @@ A full machine-readable audit of every stage is saved to `logs/pipeline_verifica
 ```bash
 pip install pandas requests
 ```
-Place `raw/corporate_action_sources/corporate_actions.csv` (from NSE Corporate Actions). All Bhavcopy ZIPs, `ind_nifty500list.csv`, and `raw/nse_symbol_changes.csv` download automatically.
+Place `raw/corporate_action_sources/corporate_actions.csv` before running Stage 6 (`actions`):
+1. Open [NSE Corporate Actions](https://www.nseindia.com/companies-listing/corporate-filings-actions) (Equities).
+2. Set the date range to cover the full dataset window (`2021-12-01` to `2026-12-22`) and download/export the CSV.
+3. Save it as `data/raw/corporate_action_sources/corporate_actions.csv`.
+
+All Bhavcopy ZIPs, `ind_nifty500list.csv`, and `raw/nse_symbol_changes.csv` download automatically.
 
 ### Commands
 - **Full end-to-end build (with stage verification):**
@@ -130,7 +124,7 @@ Place `raw/corporate_action_sources/corporate_actions.csv` (from NSE Corporate A
 | Large intermediate tables (`>100 MB`) | `processed/prices_with_isin.csv`, `prices_with_security_id.csv` | No (`.gitignore`) |
 | Identity & corporate action reviews | `processed/review/*.csv`, `processed/master/*.csv` | Yes |
 | Clean SQLite store & Contract 1 output | `processed/singularity_data.db`, `processed/prices.csv` | Yes |
-| Sanity check & validation logs | `validation_log.csv`, `validation_checks_run.csv`, `VALIDATION.md` | Yes |
+| Sanity check & validation logs | `validation_log.csv`, `validation_checks_run.csv` (and root `../VALIDATION.md`) | Yes |
 
 ### Contract 1 Output Schema (`processed/prices.csv`)
 
@@ -147,7 +141,9 @@ date,ticker,open,high,low,close,volume
 
 ## 5. Universe Selection: Stratified Random Sampling
 
-To avoid popularity, survivorship, or personal-preference bias while preserving sector diversity across large, mid, and small caps, the 50-stock universe is selected from the **NIFTY 500** using **Stratified Random Sampling** in [`select_universe.py`](select_universe.py). **No companies were manually replaced.**
+To avoid popularity or personal-preference bias while preserving sector diversity across large, mid, and small caps, the 50-stock universe is selected from the **NIFTY 500** using **Stratified Random Sampling** in [`select_universe.py`](select_universe.py). **No companies were manually replaced.**
+
+> **Known Limitation — Survivorship Bias:** Because the universe is sampled from *today's* NIFTY 500 constituent list (`ind_nifty500list.csv`) with `REQUIRE_FULL_WINDOW = True` (excluding `105` companies that did not trade across the full `2021-12-01` to `2026-12-22` window), delisted, merged, or dropped companies are not represented. Per Section 10 of the Git + Data Guide, downstream backtests must note this survivorship bias when comparing against benchmarks.
 
 ### Methodology & Reproducibility
 - **Random Seed:** `SEED = 42` (seeded per sector as `random.Random("42:" + sector)` after sorting by `symbol`, so every sector's draw is deterministic and reproducible).

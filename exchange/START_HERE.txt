@@ -1,0 +1,26 @@
+1. Unzip this folder and open a terminal inside Guide02.
+2. Fill in worksheet.csv by hand from orders.txt. Write DESIGN.md before you code.
+3. Write your own order book. The programs in reference/ are only for when you're stuck.
+4. Run your program (or a reference one) from this folder:
+
+   Python   python reference/book.py
+   R        Rscript reference/book.R
+   C++      g++ -std=c++17 reference/book.cpp -o demo   then  ./demo   (Windows: .\demo.exe)
+   Rust     rustc reference/book.rs -o demo             then  ./demo   (Windows: .\demo.exe)
+
+5. Your output should match expected.txt exactly.
+
+Each folder in tests/ has its own orders.txt and expected.txt.
+To run one, go into that folder and run from there, for example:
+   cd tests/fifo
+   python ../../reference/book.py
+   ../../demo          (C++ or Rust; Windows: ..\..\demo.exe)
+
+Input rows:   L id B|S price qty    (limit order)
+              M id B|S 0 qty        (market order, the 0 is a placeholder)
+              X id                  (cancel)
+Output lines: REST id price qty | FILL incoming resting price qty
+              EXPIRE id qty | CANCEL id qty | REJECT id
+              OPEN id side price qty   (at the end, in arrival order)
+
+The guide (Week 1, Guide 02) walks you through all of this.

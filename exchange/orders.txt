@@ -1,0 +1,10 @@
+L A S 102 4
+L B S 101 3
+L C S 101 5
+L D B 99 6
+L E B 102 6
+X C
+M F B 0 6
+L G B 99 2
+L H S 98 7
+X D

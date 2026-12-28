@@ -1,0 +1,51 @@
+symbol,company_name,sector,security_id,first_date,last_date,trading_days,tickers_used,isins_used,coverage
+ABCAPITAL,Aditya Birla Capital Ltd.,Financial Services,SEC0019,2021-12-01,2026-12-22,1249,ABCAPITAL,1,1.0
+ADANIPOWER,Adani Power Ltd.,Power,SEC0033,2021-12-01,2026-12-22,1118,ADANIPOWER,2,0.895
+ARE&M,Amara Raja Energy & Mobility Ltd.,Automobile and Auto Components,SEC0073,2021-12-01,2026-12-22,1249,AMARAJABAT > ARE&M,1,1.0
+ASIANPAINT,Asian Paints Ltd.,Consumer Durables,SEC0130,2021-12-01,2026-12-22,1249,ASIANPAINT,1,1.0
+ASTERDM,Aster DM Quality Care Ltd.,Healthcare,SEC0134,2021-12-01,2026-12-22,1249,ASTERDM,1,1.0
+ATUL,Atul Ltd.,Chemicals,SEC0140,2021-12-01,2026-12-22,1249,ATUL,1,1.0
+BAJAJHLDNG,Bajaj Holdings & Investment Ltd.,Financial Services,SEC0170,2021-12-01,2026-12-22,1249,BAJAJHLDNG,1,1.0
+BATAINDIA,Bata India Ltd.,Consumer Durables,SEC0193,2021-12-01,2026-12-22,1249,BATAINDIA,1,1.0
+BHARATFORG,Bharat Forge Ltd.,Automobile and Auto Components,SEC0216,2021-12-01,2026-12-22,1249,BHARATFORG,1,1.0
+BHEL,Bharat Heavy Electricals Ltd.,Capital Goods,SEC0221,2021-12-01,2026-12-22,1249,BHEL,1,1.0
+BSE,BSE Ltd.,Financial Services,SEC0246,2021-12-01,2026-12-22,1249,BSE,1,1.0
+CAMS,Computer Age Management Services Ltd.,Financial Services,SEC0257,2021-12-01,2026-12-22,1249,CAMS,2,1.0
+CARTRADE,Cartrade Tech Ltd.,Consumer Services,SEC0266,2021-12-01,2026-12-22,1249,CARTRADE,1,1.0
+CEMPRO,Cemindia Projects Ltd.,Construction,SEC0731,2021-12-01,2026-12-22,1249,ITDCEM > CEMPRO,1,1.0
+COHANCE,Cohance Lifesciences Ltd.,Healthcare,SEC1463,2021-12-01,2026-12-22,1249,SUVENPHAR > COHANCE,1,1.0
+DATAPATTNS,Data Patterns (India) Ltd.,Capital Goods,SEC1712,2021-12-24,2026-12-22,1232,DATAPATTNS,1,0.986
+DEEPAKFERT,Deepak Fertilisers & Petrochemicals Corp. Ltd.,Chemicals,SEC0350,2021-12-01,2026-12-22,1249,DEEPAKFERT,1,1.0
+FINCABLES,Finolex Cables Ltd.,Capital Goods,SEC0450,2021-12-01,2026-12-22,1249,FINCABLES,1,1.0
+FLUOROCHEM,Gujarat Fluorochemicals Ltd.,Chemicals,SEC0456,2021-12-01,2026-12-22,1187,FLUOROCHEM,1,0.95
+GALLANTT,Gallantt Ispat Ltd.,Capital Goods,SEC0472,2021-12-01,2026-12-22,1046,GALLANTT,1,0.837
+GILLETTE,Gillette India Ltd.,Fast Moving Consumer Goods,SEC0499,2021-12-01,2026-12-22,1249,GILLETTE,1,1.0
+GRANULES,Granules India Ltd.,Healthcare,SEC0537,2021-12-01,2026-12-22,1249,GRANULES,1,1.0
+GRAVITA,Gravita India Ltd.,Metals & Mining,SEC0541,2021-12-01,2026-12-22,1187,GRAVITA,1,0.95
+GRSE,Garden Reach Shipbuilders & Engineers Ltd.,Capital Goods,SEC0550,2021-12-01,2026-12-22,1249,GRSE,1,1.0
+HCLTECH,HCL Technologies Ltd.,Information Technology,SEC0576,2021-12-01,2026-12-22,1249,HCLTECH,1,1.0
+HDFCAMC,HDFC Asset Management Company Ltd.,Financial Services,SEC0578,2021-12-01,2026-12-22,1249,HDFCAMC,1,1.0
+HEROMOTOCO,Hero MotoCorp Ltd.,Automobile and Auto Components,SEC0591,2021-12-01,2026-12-22,1249,HEROMOTOCO,1,1.0
+HINDPETRO,Hindustan Petroleum Corporation Ltd.,Oil Gas & Consumable Fuels,SEC0606,2021-12-01,2026-12-22,1249,HINDPETRO,1,1.0
+ICICILIFE,ICICI Life Insurance Ltd.,Financial Services,SEC0652,2021-12-01,2026-12-22,1249,ICICIPRULI > ICICILIFE,1,1.0
+INDIGO,InterGlobe Aviation Ltd.,Services,SEC0685,2021-12-01,2026-12-22,1249,INDIGO,1,1.0
+JWL,Jupiter Wagons Ltd.,Capital Goods,SEC0272,2021-12-01,2026-12-22,1192,CEBBCO > JWL,1,0.954
+M&MFIN,Mahindra & Mahindra Financial Services Ltd.,Financial Services,SEC0903,2021-12-01,2026-12-22,1249,M&MFIN,1,1.0
+MANAPPURAM,Manappuram Finance Ltd.,Financial Services,SEC0930,2021-12-01,2026-12-22,1249,MANAPPURAM,1,1.0
+MCX,Multi Commodity Exchange of India Ltd.,Financial Services,SEC0963,2021-12-01,2026-12-22,1249,MCX,2,1.0
+MGL,Mahanagar Gas Ltd.,Oil Gas & Consumable Fuels,SEC0970,2021-12-01,2026-12-22,1249,MGL,1,1.0
+NATCOPHARM,NATCO Pharma Ltd.,Healthcare,SEC1025,2021-12-01,2026-12-22,1249,NATCOPHARM,1,1.0
+NAUKRI,Info Edge (India) Ltd.,Consumer Services,SEC1028,2021-12-01,2026-12-22,1249,NAUKRI,2,1.0
+OBEROIRLTY,Oberoi Realty Ltd.,Realty,SEC1096,2021-12-01,2026-12-22,1249,OBEROIRLTY,1,1.0
+PAGEIND,Page Industries Ltd.,Textiles,SEC1121,2021-12-01,2026-12-22,1249,PAGEIND,1,1.0
+POWERGRID,Power Grid Corporation of India Ltd.,Power,SEC1181,2021-12-01,2026-12-22,1249,POWERGRID,1,1.0
+TATAELXSI,Tata Elxsi Ltd.,Information Technology,SEC1486,2021-12-01,2026-12-22,1249,TATAELXSI,1,1.0
+TEJASNET,Tejas Networks Ltd.,Telecommunication,SEC1508,2021-12-01,2026-12-22,1249,TEJASNET,1,1.0
+TIINDIA,Tube Investments of India Ltd.,Automobile and Auto Components,SEC1522,2021-12-01,2026-12-22,1249,TIINDIA,1,1.0
+TIMKEN,Timken India Ltd.,Capital Goods,SEC1527,2021-12-01,2026-12-22,1249,TIMKEN,1,1.0
+UBL,United Breweries Ltd.,Fast Moving Consumer Goods,SEC1559,2021-12-01,2026-12-22,1249,UBL,1,1.0
+UCOBANK,UCO Bank,Financial Services,SEC1561,2021-12-01,2026-12-22,1249,UCOBANK,1,1.0
+ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,SEC1569,2021-12-01,2026-12-22,1249,ULTRACEMCO,1,1.0
+UNITDSPR,United Spirits Ltd.,Fast Moving Consumer Goods,SEC0960,2021-12-01,2026-12-22,1249,MCDOWELL-N > UNITDSPR,1,1.0
+VEDL,Vedanta Ltd.,Metals & Mining,SEC1600,2021-12-01,2026-12-22,1249,VEDL,1,1.0
+ZENSARTECH,Zensar Technolgies Ltd.,Information Technology,SEC1666,2021-12-01,2026-12-22,1249,ZENSARTECH,1,1.0

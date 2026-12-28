@@ -1,0 +1,10 @@
+check,flags,run_on
+price_not_above_zero,0,2026-12-23
+negative_volume,0,2026-12-23
+ohlc_order,0,2026-12-23
+duplicate_row,0,2026-12-23
+not_a_weekday,0,2026-12-23
+on_a_holiday,0,2026-12-23
+missing_trading_days,9,2026-12-23
+move_beyond_20pct,6,2026-12-23
+second_source_mismatch,0,2026-12-23

@@ -1,0 +1,8 @@
+team: codex-titans
+languages: [cpp, python]
+build: docker build -t {image} -f Dockerfile .
+strategy: python strategy/main.py --data {prices} --out {weights}
+backtest: python backtester/main.py --prices {prices} --weights {weights} --cash {cash} --cost {cost} --out {out}
+engine: ./exchange/build/engine --port {port}
+bot: ./bot/build/bot --host {host} --port {port}
+reported: {bot_summary: results/bot_summary.csv, scenario_claims: results/backtest_summary.csv}

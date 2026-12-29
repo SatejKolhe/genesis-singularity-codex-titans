@@ -30,3 +30,21 @@ Every component checkpoint and bug fix is independently verified and signed off 
   - **Surveillance gaps:** Multi-month gaps when tickers shift out of `SERIES == "EQ"` (e.g., `BE`/ASM periods for `GALLANTT`, `ADANIPOWER`, `FLUOROCHEM`, `GRAVITA`, `JWL`) are kept unfilled rather than forward-filled.
   - **Initial commit note:** Original `data/pipeline` commit (`df94a3f`) landed as a single commit; subsequent review fixes (`e6d4250`–`1214a78`) were pushed as separate incremental commits.
   - **Status:** **APPROVED** — `@SatejKolhe` (`2026-12-28`)
+
+---
+
+## `backtester/` — Historical Backtester Sign-Off
+- **Date:** 2026-12-29
+- **Component:** `backtester/`
+- **PR / Issue:** `backtester` PR
+- **Validator:** @SatejKolhe
+- **Checks Performed:**
+  - Unit test suite (`py -m unittest discover -s backtester/tests -v`): 7/7 tests passed (`test_data_validation_rejects_bad_inputs`, `test_fee_and_flat_price_sensitivity`, `test_multi_stock_momentum_and_metrics`, `test_no_lookahead_bias_on_future_mutation`, `test_rule_a_exact_accounting`, `test_rule_b_moving_average_exact`, `test_unaffordable_buy_is_skipped_and_sells_run_first`).
+  - Independent 5-day hand-calculated accounting check (100 shares bought at Day 2 open = 100.0, sold at Day 4 open = 120.0, `starting_cash = 100,000.0`, `fee_rate = 0.001`, `slippage_bps = 0.0`): Exact formula `100000 + 100*(120 - 100) - 0.001*100*(100 + 120) = 101,978.00`; engine returned `101,978.00` with 2 fills.
+  - End-to-end integration test on `data/processed/prices.csv` (`EqualWeightMomentumStrategy(lookback=20, top_k=5)`, `starting_cash = 100,000.0`, `fee_rate = 0.001`, `slippage_bps = 5.0`): Completed across all 1,249 trading days (`final_equity = 417,467.93`, `total_return = 317.47%`, `cagr = 33.42%`, `max_drawdown = 28.87%`, `sharpe_ratio = 1.26`, `num_fills = 1,542`, `num_round_trips = 852`, `fees_paid = 51,433.68`).
+  - Code audit (`backtester/engine.py`): Verified zero look-ahead (day `t - 1` close signals via `slice_up_to(date)` execute at day `t` open), sells run before buys to free cash, adverse slippage applied, unaffordable buys skipped cleanly, and halted/missing bars valued at last known close `<= date`.
+- **Notes / Known Issues:**
+  - Sticky omitted tickers: `pending_targets.get(ticker, cur_qty)` preserves existing holdings if a ticker is omitted; strategies must explicitly emit `0` to exit.
+  - Short-selling edge case (`allow_short=True`): Covering a short (`prev_qty < 0, delta > 0`) leaves `realized_pnl = 0.0` and does not pop `0` from `positions` (non-blocking; `allow_short=False` by default).
+  - Submission portal CLI: Currently a Python library; a CLI wrapper (`--prices --weights --cash --cost --out`) matching `docs/backtester spec v1.md` is needed for the automated grader.
+  - Status: APPROVED — @SatejKolhe (2026-12-29)
